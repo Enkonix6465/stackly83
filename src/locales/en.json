@@ -1,0 +1,2748 @@
+{
+  "nav": {
+    "home": "Home",
+    "home1": "Home 1",
+    "home2": "Home 2",
+    "about": "About Us",
+    "services": "Services",
+    "allServices": "All Services",
+    "sportsTraining": "Sports Training",
+    "spaTherapies": "Spa Therapies",
+    "holisticHealing": "Holistic Healing",
+    "nutritionPlans": "Nutrition Plans",
+    "mindfulLiving": "Data Analytics",
+    "wellnessEvents": "Financial Planning",
+    "blog": "Blog",
+    "contact": "Contact Us",
+    "logout": "Log Out"
+  },
+  "common": {
+    "language": "Language",
+    "english": "English",
+    "arabic": "Arabic",
+    "hebrew": "Hebrew",
+    "videoNotSupported": "Your browser does not support the video tag.",
+    "viewDetails": "View Details"
+  },
+  "footer": {
+    "companyDescription": "Connecting individuals with certified health professionals worldwide to achieve optimal wellness and health goals.",
+    "quickLinks": "Quick Links",
+    "forFreelancers": "Our Services",
+    "contactUs": "Contact Us",
+    "home1": "Home1",
+    "home2": "Home2",
+    "about": "About",
+    "services": "Services",
+    "blog": "Blog",
+    "contact": "Contact",
+    "sportsTraining": "Sports Training",
+    "spaTherapies": "Spa Therapies",
+    "holisticHealing": "Holistic Healing",
+    "nutritionPlans": "Nutrition Plans",
+    "mindfulLiving": "Data Analytics",
+    "wellnessEvents": "Financial Planning",
+    "phone": "+192 123 4567",
+    "email": "info@wellnesshub.com",
+    "address": "123 Wellness Street, Health City, Country",
+    "copyright": "© 2025 WellnessHub. All rights reserved."
+  },
+  "login": {
+    "welcomeBack": "Welcome back",
+    "loginToContinue": "Login to continue",
+    "email": "Email",
+    "password": "Password",
+    "emailPlaceholder": "you@example.com",
+    "passwordPlaceholder": "Enter your password",
+    "signIn": "Sign in",
+    "forgotPassword": "Forgot your password?",
+    "reset": "Reset",
+    "noAccount": "Don't have an account?",
+    "register": "Register",
+    "errorEmailPassword": "Please enter email and password"
+  },
+  "forgotPassword": {
+    "resetPassword": "Reset Password",
+    "setNewPassword": "Set New Password",
+    "enterEmailToContinue": "Enter your email to continue",
+    "createNewPassword": "Create a new password",
+    "email": "Email",
+    "emailPlaceholder": "you@example.com",
+    "newPassword": "New Password",
+    "confirmPassword": "Confirm Password",
+    "newPasswordPlaceholder": "Enter new password",
+    "confirmPasswordPlaceholder": "Confirm new password",
+    "continue": "Continue",
+    "back": "Back",
+    "resetPasswordButton": "Reset Password",
+    "rememberPassword": "Remember your password?",
+    "signIn": "Sign in",
+    "errorEmailRequired": "Please enter your email address",
+    "errorEmailNotFound": "Email address not found",
+    "errorPasswordLength": "Password must be at least 6 characters",
+    "errorPasswordsMismatch": "Passwords do not match",
+    "successEmailVerified": "Email verified! Please enter your new password.",
+    "successPasswordReset": "Password reset successfully! Redirecting to login..."
+  },
+  "register": {
+    "createAccount": "Create your account",
+    "joinUs": "Join us and get started",
+    "firstName": "First Name",
+    "lastName": "Last Name",
+    "email": "Email",
+    "password": "Password",
+    "confirmPassword": "Confirm Password",
+    "firstNamePlaceholder": "First name",
+    "lastNamePlaceholder": "Last name",
+    "emailPlaceholder": "you@example.com",
+    "passwordPlaceholder": "At least 6 characters",
+    "confirmPasswordPlaceholder": "Re-enter your password",
+    "createAccountButton": "Create Account",
+    "forgotPassword": "Forgot your password?",
+    "reset": "Reset",
+    "alreadyHaveAccount": "Already have an account?",
+    "login": "Login",
+    "errorNameRequired": "Please enter your first and last name",
+    "errorEmailInvalid": "Please enter a valid email",
+    "errorPasswordLength": "Password must be at least 6 characters",
+    "errorPasswordsMismatch": "Passwords do not match"
+  },
+  "home": {
+    "showcase": {
+      "title": "Transform Your Wellness Journey",
+      "subtitle": "Discover personalized health programs and  comprehensive wellness solutions.",
+      "exploreButton": "Start Your Journey",
+      "reachOutButton": "Get Consultation"
+    },
+    "education": {
+      "badge": "About Education",
+      "title": "Degrees in Various Academic Disciplines",
+      "description": "Not only can university offer an environment rich in our social and cultural experiences.",
+      "features": {
+        "accessCourses": "Access to all our courses",
+        "latestSkills": "Learn the latest skills",
+        "upskillOrganization": "Upskill your organization"
+      },
+      "readMoreButton": "Read More"
+    },
+    "companies": {
+      "title": "We Collaborate with 20+ Leading Companies",
+      "subtitle": "Trusted by industry leaders worldwide to deliver excellence",
+      "google": "Google",
+      "facebook": "Facebook",
+      "ibm": "IBM",
+      "slack": "Slack",
+      "zoom": "Zoom"
+    },
+    "welcome": {
+      "title": "Welcome to Your Wellness Journey",
+      "subtitle": "Transform your health and wellness with personalized programs designed for your unique needs.",
+      "stats": {
+        "activeMembers": "Active Members",
+        "successRate": "Success Rate",
+        "yearsExperience": "Years Experience",
+        "wellnessPrograms": "Wellness Programs"
+      },
+      "benefits": {
+        "physicalHealth": {
+          "title": "Physical Health",
+          "description": "Improve your physical well-being through personalized fitness programs, nutrition guidance, and preventive healthcare services.",
+          "benefits": {
+            "increasedEnergy": "Increased energy levels",
+            "cardiovascularHealth": "Better cardiovascular health",
+            "muscleStrength": "Enhanced muscle strength"
+          }
+        },
+        "mentalWellness": {
+          "title": "Mental Wellness",
+          "description": "Support your mental health with counseling, stress management techniques, and mindfulness practices.",
+          "benefits": {
+            "stressReduction": "Reduced stress and anxiety",
+            "improvedFocus": "Improved focus and concentration",
+            "betterSleep": "Better sleep quality"
+          }
+        },
+        "nutritionalBalance": {
+          "title": "Nutritional Balance",
+          "description": "Achieve optimal nutrition through personalized meal plans, dietary guidance, and healthy eating habits.",
+          "benefits": {
+            "mealPlans": "Personalized meal plans",
+            "eatingHabits": "Healthy eating habits",
+            "improvedMetabolism": "Improved metabolism"
+          }
+        }
+      }
+    },
+    "services": {
+      "title": "Our Services",
+      "subtitle": "Comprehensive health and wellness programs tailored to your needs",
+      "balanceBodyMind": {
+        "title": "Balance Body & Mind",
+        "description": "Integrate physical fitness with mental health practices for holistic well-being."
+      },
+      "healthyDailyLife": {
+        "title": "Healthy Daily Life",
+        "description": "Build sustainable daily habits and routines that support your wellness goals."
+      },
+      "nutritionStrategies": {
+        "title": "Nutrition Strategies",
+        "description": "Personalized nutrition counseling and meal planning for optimal health."
+      },
+      "workoutRoutines": {
+        "title": "Workout Routines",
+        "description": "Custom fitness programs designed by certified trainers for your specific goals."
+      },
+      "ctaButton": "Explore Our Programs"
+    },
+    "testimonials": {
+      "title": "Client Testimonials",
+      "subtitle": "Hear from our satisfied clients who transformed their wellness journey",
+      "testimonial1": {
+        "title": "Take Charge of Your Life",
+        "content": "The wellness program completely transformed my approach to health. I've never felt more energized and confident in my daily life. The personalized approach made all the difference.",
+        "author": "by Thomas Bradley"
+      },
+      "testimonial2": {
+        "title": "Ways to Get Motivated",
+        "content": "I struggled with motivation for years. This program gave me the tools and support I needed to build lasting healthy habits. The community aspect is incredible!",
+        "author": "by Sarah Mitchell"
+      },
+      "testimonial3": {
+        "title": "Boost Your Metabolism",
+        "content": "The nutrition guidance and workout routines helped me boost my metabolism naturally. I've lost weight and gained so much energy. Highly recommend!",
+        "author": "by Michael Johnson"
+      }
+    },
+    "cta": {
+      "programsLabel": "WELLNESS PROGRAMS",
+      "title": "A peek of our wellness creations",
+      "subtitle": "Transform your health with our proven wellness programs",
+      "contentBox": {
+        "programsLabel": "PROGRAMS",
+        "title": "A peek of our wellness creations",
+        "description": "Our comprehensive wellness programs combine nutrition, fitness, and mindfulness to create lasting transformation in your health journey. Discover personalized solutions designed for your unique needs.",
+        "features": {
+          "personalizedPlans": "Personalized wellness plans",
+          "expertGuidance": "Expert guidance and support",
+          "provenResults": "Proven results and success stories"
+        },
+        "exploreButton": "EXPLORE PROGRAMS"
+      }
+    },
+    "hero": {
+      "title": "Transform Your Health & Wellness Journey",
+      "description": "A comprehensive platform built for individuals to access personalized health programs, expert guidance, and wellness solutions worldwide.",
+      "exploreBlogsButton": "Explore Wellness Tips",
+      "getStartedButton": "Start Your Journey"
+    },
+    "about": {
+      "title": "About Us",
+      "subtitle": "Empowering Your Digital Success",
+      "description": "We are a global health and wellness platform built to connect individuals with certified health professionals across every specialty. Our mission is to simplify access to healthcare by offering secure consultations, personalized wellness plans, and real-time support. With experts in nutrition, fitness, mental health, preventive care, and more, we make it easy to find the right health professional for every need. By combining transparency, accessibility, and innovation, we ensure that both clients and health professionals can thrive. Together, we are shaping the future of healthcare through trust, opportunity, and wellness.",
+      "stats": {
+        "projectsCompleted": "Wellness Programs Completed",
+        "happyClients": "Healthy Clients"
+      },
+      "features": {
+        "fastDelivery": {
+          "title": "Quick Response",
+          "description": "Fast response times for health consultations and support"
+        },
+        "qualityAssurance": {
+          "title": "Quality Care",
+          "description": "Rigorous standards and quality control for all health services"
+        },
+        "support24": {
+          "title": "24/7 Support",
+          "description": "Round-the-clock assistance for all your wellness needs"
+        }
+      },
+      "ctaButton": "Learn More About Us",
+      "clientsPartners": {
+        "title": "Our Clients & Partners",
+        "description": "We work with individuals, families, and organizations to create comprehensive wellness solutions that deliver real results."
+      },
+      "whatWeOffer": {
+        "title": "What We Offer",
+        "bodyBalance": {
+          "title": "Body Balance",
+          "duration": "60 MINUTES",
+          "description": "A comprehensive wellness program that combines physical fitness with mental health practices, meditation, and stress management techniques for holistic well-being."
+        },
+        "zumba": {
+          "title": "Zumba",
+          "duration": "45 MINUTES",
+          "description": "High-energy dance fitness classes that combine Latin dance rhythms with effective cardio workouts to help you stay motivated and healthy."
+        },
+        "basicPilates": {
+          "title": "Basic Pilates",
+          "duration": "50 MINUTES",
+          "description": "Strengthen your core and improve your posture with our beginner-friendly Pilates classes. Focus on controlled movements, breathing techniques, and building a strong foundation for overall body strength and flexibility."
+        },
+        "yogaZen": {
+          "title": "Yoga Zen",
+          "duration": "75 MINUTES",
+          "description": "Find your inner peace and balance through our gentle Yoga Zen practice. This meditative class combines slow movements, deep breathing, and mindfulness techniques to reduce stress and enhance mental clarity."
+        },
+        "readMore": "Read More"
+      }
+    },
+    "blog": {
+      "title": "Latest Blog",
+      "subtitle": "Insights, tips, and wellness stories",
+      "showLess": "Show Less",
+      "seeAllPosts": "See All Posts",
+      "posts": {
+        "gettingStarted": {
+          "title": "Getting Started on Your Wellness Journey",
+          "excerpt": "A step-by-step guide to beginning your health and wellness transformation."
+        },
+        "highPayingClients": {
+          "title": "Achieve Your Health Goals",
+          "excerpt": "Proven strategies to build sustainable habits and improve your well-being."
+        },
+        "multipleProjects": {
+          "title": "Balancing Health & Life",
+          "excerpt": "Time management tips for maintaining wellness while managing daily responsibilities."
+        },
+        "topSkills": {
+          "title": "Top Wellness Trends 2025",
+          "excerpt": "Discover the most popular health and wellness approaches this year."
+        },
+        "successStories": {
+          "title": "Wellness Success Stories",
+          "excerpt": "Inspiring journeys of individuals who transformed their health and wellness."
+        },
+        "clientExpectations": {
+          "title": "Managing Client Expectations",
+          "excerpt": "Tips to communicate clearly and deliver exceptional results."
+        }
+      }
+    },
+    "categories": {
+      "title": "Categories",
+      "subtitle": "Explore the areas freelancers specialize in",
+      "developmentIT": "Development & IT",
+      "designCreative": "Design & Creative",
+      "writingTranslation": "Writing & Translation",
+      "marketingSales": "Marketing & Sales",
+      "videoAnimation": "Video & Animation",
+      "adminSupport": "Admin & Support"
+    },
+    "contact": {
+      "title": "Let's Transform Your Health Journey",
+      "description": "Whether it's starting a new wellness routine or optimizing your current health plan, we're here to help you achieve your health goals with personalized, evidence-based solutions.",
+      "features": {
+        "webMobile": "Personalized wellness programs",
+        "futureReady": "Future-ready health strategies",
+        "transparent": "Transparent process & regular check-ins",
+        "support": "Dedicated long-term wellness support"
+      },
+      "startProjectButton": "Start Your Wellness Journey"
+    }
+  },
+  "mindfulLiving": {
+    "title": "Advanced Data Analytics",
+    "description": "Leverage data, statistics, and ML to uncover insights and drive smarter decisions.",
+    "connectButton": "Talk to a Wellness Coach",
+    "learnMore": "Learn More",
+    "servicesTitle": "MINDFUL LIVING",
+    "strategiesTitle": "Build a calmer, more intentional life",
+    "strategiesDescription": "We guide you with practical, evidence-based tools to bring mindfulness into your everyday routines—breathwork, movement, journaling, and gentle habit-building.",
+
+    "strategicTitle": "A compassionate, structured path to mindfulness",
+    "strategicDescription": "Our approach blends mindful awareness, gentle accountability, and supportive coaching to help you sustain calm and clarity in the long run.",
+    "dataDriven": "Evidence-based mindfulness techniques",
+    "multiChannel": "Breathwork, movement, journaling, reflection",
+    "roiFocused": "Sustainable habits for lasting balance",
+    "marketingServicesTitle": "Mindful Living Focus Areas",
+    "socialMediaManagement": "Breathwork and grounding exercises",
+    "ppcGoogleAds": "Mindful movement and stretching flows",
+    "emailMarketing": "Journaling prompts for clarity",
+    "contentMarketing": "Guided meditations and reflections",
+    "analyticsReporting": "Weekly check-ins and progress tracking",
+
+    "marketingProcessTitle": "Your Mindful Living Journey",
+    "marketingProcessDescription": "A supportive progression that meets you where you are and grows with you over time.",
+    "researchStrategyTitle": "Assess & Intend",
+    "researchStrategyDescription": "Identify stress patterns, energy rhythms, and intentions for your mindful routine.",
+    "contentCreationTitle": "Practice & Integrate",
+    "contentCreationDescription": "Introduce short, consistent practices—breath, movement, and reflection—to your day.",
+    "campaignExecutionTitle": "Sustain & Adjust",
+    "campaignExecutionDescription": "Adapt practices to your lifestyle and build resilience with gentle accountability.",
+    "optimizeScaleTitle": "Deepen & Flourish",
+    "optimizeScaleDescription": "Strengthen your awareness, expand your toolkit, and maintain balance long-term.",
+
+    "benefits": {
+      "mindfulBreathing": "Mindful Breathing",
+      "gentleMovement": "Gentle Movement",
+      "dailyReflection": "Daily Reflection",
+      "stressReduction": "Stress Reduction"
+    },
+
+    "faq": {
+      "badge": "MINDFUL LIVING FAQ",
+      "title": "Common Questions About Mindful Living",
+      "questions": {
+        "q1": {
+          "question": "What is mindful living?",
+          "answer": "Mindful living is the practice of bringing conscious awareness to your daily activities, thoughts, and emotions. It involves being present in the moment and cultivating a sense of calm and clarity in your everyday life."
+        },
+        "q2": {
+          "question": "How much time do I need to practice mindfulness?",
+          "answer": "Even just 5-10 minutes a day can make a significant difference. We'll help you start with small, manageable practices that fit into your existing routine and gradually build from there."
+        },
+        "q3": {
+          "question": "Do I need any special equipment or experience?",
+          "answer": "No special equipment is needed! Mindful living can be practiced anywhere, anytime. Our approach focuses on simple techniques like breathing exercises, gentle movement, and reflection that anyone can learn."
+        },
+        "q4": {
+          "question": "How will mindful living help with stress?",
+          "answer": "Mindful practices help activate your body's relaxation response, reduce cortisol levels, and improve your ability to handle challenging situations with greater calm and clarity."
+        },
+        "q5": {
+          "question": "Can mindful living improve my relationships?",
+          "answer": "Absolutely! By practicing mindfulness, you develop greater emotional awareness and empathy, which helps you communicate more effectively, listen more deeply, and respond thoughtfully rather than react impulsively in your relationships."
+        }
+      }
+    },
+
+    "testimonials": {
+      "title": "Data Analytics",
+      "subtitle": "Hear from learners and professionals who advanced their careers with analytics",
+      "member1": {
+        "name": "Sarah Martinez",
+        "role": "Marketing Professional",
+        "content": "The mindful breathing exercises completely changed how I handle work stress. I feel more centered and focused throughout my day. The gentle approach made it easy to stick with."
+      },
+      "member2": {
+        "name": "Michael Chen",
+        "role": "Software Engineer",
+        "content": "I was skeptical about mindfulness, but the daily reflection practices helped me sleep better and feel more balanced. The techniques are simple but incredibly effective."
+      },
+      "member3": {
+        "name": "Emily Rodriguez",
+        "role": "Teacher",
+        "content": "The gentle movement sequences and breathing exercises have been life-changing. I feel more patient and present with my students, and my anxiety has decreased significantly."
+      },
+      "member4": {
+        "name": "James Wilson",
+        "role": "Healthcare Worker",
+        "content": "Working in healthcare can be overwhelming, but the mindful living practices help me stay grounded. The journaling prompts and breathing techniques are perfect for busy schedules."
+      }
+    },
+
+    "practices": {
+      "title": "Mindful Living Practices",
+      "subtitle": "Simple, effective techniques to bring mindfulness into your daily life",
+      "breathingExercises": "Breathing Exercises",
+      "gentleMovement": "Gentle Movement",
+      "dailyReflection": "Daily Reflection",
+      "mindfulEating": "Mindful Eating",
+      "bodyScan": "Body Scan",
+      "gratitudePractice": "Gratitude Practice",
+      "walkingMeditation": "Walking Meditation",
+      "stressRelief": "Stress Relief"
+    },
+
+    "ctaTitle": "Start Your Data Analytics Journey",
+    "ctaDescription": "Master analytics fundamentals, tools, and workflows to generate real business impact.",
+    "startProjectButton": "Start Your Analytics Journey",
+    "viewServicesButton": "View Data Analytics Programs",
+
+    "digitalMarketingSolutionsTitle": "Mindful Living Tools",
+    "digitalMarketingSolutionsDescription": "A practical toolkit to bring mindfulness into real life—simple, flexible, and sustainable.",
+    "breathingRoutines": "Mindful breathing routines",
+    "movementSequences": "Gentle movement sequences",
+    "guidedMeditations": "Guided meditations",
+    "journalingPrompts": "Daily journaling prompts",
+    "microHabits": "Micro-habits for balance",
+    "reflectionTemplates": "Weekly reflection templates",
+    "intentionSetting": "Personal intention setting",
+    "communityPractice": "Community and shared practice"
+  },
+  "home2": {
+    "showcase": {
+      "featuredWork": "EDUCATION & LEARNING",
+      "title": "Transform Your Future Through Education",
+      "subtitle": "Unlock your potential with world-class courses and expert instructors",
+      "exploreButton": "Explore Courses",
+      "reachOutButton": "Get Started"
+    },
+    "bestServices": {
+      "label": "SERVICES",
+      "title": "Our Best Services",
+      "services": {
+        "businessAnalysis": {
+          "title": "Business Analysis",
+          "subtitle": "We always provide people a complete solution focused of any business."
+        },
+        "reportsAnalysis": {
+          "title": "Reports Analysis",
+          "subtitle": "We always provide people a complete solution focused of any business."
+        },
+        "profitPlanning": {
+          "title": "Profit Planning",
+          "subtitle": "We always provide people a complete solution focused of any business."
+        },
+        "projectReporting": {
+          "title": "Project Reporting",
+          "subtitle": "We always provide people a complete solution focused of any business."
+        },
+        "estatePlanning": {
+          "title": "Estate Planning",
+          "subtitle": "We always provide people a complete solution focused of any business."
+        },
+        "securityEnhanced": {
+          "title": "Security Enhanced",
+          "subtitle": "We always provide people a complete solution focused of any business."
+        },
+        "cloudComputing": {
+          "title": "Cloud Computing",
+          "subtitle": "We always provide people a complete solution focused of any business."
+        },
+        "cryptocurrency": {
+          "title": "Cryptocurrency",
+          "subtitle": "We always provide people a complete solution focused of any business."
+        }
+      }
+    },
+    "educationStats": {
+      "coursesPublished": "Courses Published",
+      "qualifiedStaff": "Qualified Staff",
+      "happyStudents": "Happy Students",
+      "yearsExperience": "Years of Experience"
+    },
+    "portfolio": {
+      "title": "Wellness Services",
+      "subtitle": "Comprehensive health and wellness programs tailored to your needs",
+      "services": {
+        "webDevelopment": {
+          "title": "Nutrition Counseling",
+          "category": "Personalized meal plans & dietary guidance"
+        },
+        "mobileAppDevelopment": {
+          "title": "Fitness Training",
+          "category": "Custom workout routines & personal training"
+        },
+        "uiuxDesign": {
+          "title": "Mental Health Support",
+          "category": "Counseling, therapy & mindfulness programs"
+        },
+        "contentWriting": {
+          "title": "Wellness Coaching",
+          "category": "Life coaching & habit formation support"
+        },
+        "mindfulLiving": {
+          "title": "Mindful Living",
+          "category": "Mindfulness, balance, and intentional everyday wellbeing"
+        },
+        "holisticHealing": {
+          "title": "Holistic Wellness",
+          "category": "Integrated mind-body wellness approaches"
+        }
+      },
+      "exploreAllServices": "Explore All Programs"
+    },
+    "testimonials": {
+      "title": "What Our Fantastic Clients Say",
+      "subtitle": "Real students, real transformations in their learning journey",
+      "verifiedClient": "Verified Student",
+      "clients": {
+        "sophia": {
+          "name": "Sarah Martinez",
+          "role": "Computer Science Student",
+          "content": "The online courses completely transformed my career path. I learned practical coding skills that helped me land my dream job as a software developer. The instructors were incredibly supportive throughout my journey."
+        },
+        "david": {
+          "name": "Michael Chen",
+          "role": "Business Analytics Graduate",
+          "content": "The data science program exceeded my expectations. The hands-on projects and expert guidance helped me transition into a new career field. I gained both confidence and competence."
+        },
+        "aisha": {
+          "name": "Emily Rodriguez",
+          "role": "Digital Marketing Learner",
+          "content": "The courses were life-changing for my business. I learned practical marketing strategies that doubled my client base within 6 months. The flexible learning format fit perfectly with my busy schedule."
+        }
+      }
+    },
+    "statistics": {
+      "title": "Our Impact",
+      "subtitle": "Transforming lives through comprehensive health and wellness programs",
+      "stats": {
+        "projectsCompleted": "Lives Transformed",
+        "happyClients": "Happy Members",
+        "yearsExperience": "Years Experience",
+        "clientSatisfaction": "Success Rate"
+      }
+    },
+    "process": {
+      "title": "Your Wellness Journey",
+      "subtitle": "A personalized approach to achieving your health and wellness goals",
+      "steps": {
+        "step1": {
+          "title": "Health Assessment",
+          "desc": "Complete a comprehensive evaluation of your current health status and goals."
+        },
+        "step2": {
+          "title": "Personalized Plan",
+          "desc": "Receive a customized wellness program tailored to your specific needs."
+        },
+        "step3": {
+          "title": "Expert Guidance",
+          "desc": "Work with certified professionals who provide ongoing support and motivation."
+        },
+        "step4": {
+          "title": "Track Progress",
+          "desc": "Monitor your achievements and celebrate milestones on your wellness journey."
+        }
+      }
+    },
+    "contactCta": {
+      "title": "An Independent Education Platform",
+      "subtitle": "We believe education is the foundation of success. Join thousands of students advancing their careers through our expert-led courses and personalized learning experiences.",
+      "emailPlaceholder": "Enter your email address",
+      "button": "Contact"
+    },
+    "becauseYouMatter": {
+      "title": "Empowering Minds, Shaping Futures",
+      "subtitle": "Transforming education through personalized learning, expert guidance, and innovative resources for your success.",
+      "services": {
+        "familyMedicine": {
+          "title": "Expert Faculty & Educators",
+          "description": "Learn from highly qualified instructors and industry experts dedicated to providing personalized guidance and mentorship throughout your educational journey."
+        },
+        "certifiedProfessionals": {
+          "title": "Modern Learning Resources",
+          "description": "Access cutting-edge educational tools, digital libraries, interactive courses, and hands-on learning experiences designed for today's learners."
+        },
+        "improveLife": {
+          "title": "Transform Your Future",
+          "description": "Achieve your career aspirations through our comprehensive programs, skill development courses, and career support services that prepare you for success."
+        }
+      }
+    },
+    "gallery": {
+      "title": "Wellness Gallery",
+      "subtitle": "See the positive impact of our health and wellness programs",
+      "viewMore": "View All Programs",
+      "items": {
+        "item1": {
+          "title": "Nutrition Programs",
+          "category": "Nutrition"
+        },
+        "item2": {
+          "title": "Fitness Training",
+          "category": "Fitness"
+        },
+        "item3": {
+          "title": "Mental Health Support",
+          "category": "Mental Health"
+        },
+        "item4": {
+          "title": "Wellness Coaching",
+          "category": "Coaching"
+        },
+        "item5": {
+          "title": "Preventive Care",
+          "category": "Healthcare"
+        },
+        "item6": {
+          "title": "Holistic Wellness",
+          "category": "Wellness"
+        }
+      }
+    },
+    "whyChooseHealthCoach": {
+      "title": "Why Choosing Health Coach",
+      "subtitle": "Handpicked coaches and health experts for personalized care between doctor visits.",
+      "services": {
+        "nutritionStrategies": {
+          "title": "Nutrition Strategies",
+          "description": "Personalized meal plans and dietary guidance tailored to your health goals and lifestyle preferences."
+        },
+        "workoutRoutines": {
+          "title": "Workout Routines",
+          "description": "Custom fitness programs designed by certified trainers to help you achieve your physical wellness goals."
+        },
+        "supportMotivation": {
+          "title": "Support & Motivation",
+          "description": "Continuous encouragement and professional support to keep you motivated throughout your wellness journey."
+        }
+      }
+    },
+    "wellnessPrograms": {
+      "title": "Wellness Programs",
+      "subtitle": "Comprehensive health and wellness solutions for your journey",
+      "programs": {
+        "balanceBodyMind": {
+          "title": "Balance Body & Mind",
+          "subtitle": "The relationship between the mind and body is complex."
+        },
+        "physicalActivity": {
+          "title": "Physical Activity",
+          "subtitle": "Walking, running, dancing, swimming, yoga are a few physical activity."
+        },
+        "fitnessPerformance": {
+          "title": "Fitness & Performance",
+          "subtitle": "We're here to help you overcome the barriers in the way to a healthier."
+        },
+        "exerciseProgram": {
+          "title": "Exercise Program",
+          "subtitle": "The relationship between the mind and body is complex."
+        },
+        "healthyDailyLife": {
+          "title": "Healthy Daily Life",
+          "subtitle": "People are most productive when they wake up, and setting up a routine."
+        },
+        "improvingHealth": {
+          "title": "Improving Health",
+          "subtitle": "The best solution of course is combining diet improvements together."
+        }
+      }
+    },
+    "experienceStats": {
+      "title": "Over 20 Years of Experience",
+      "subtitle": "Health Coaches look at exercise, eating, wellness, and food not just as calories and weight loss, but also on mental, physical, and spiritual terms.",
+      "button": "REQUEST A FREE CONSULTATION",
+      "stats": {
+        "workoutSessions": {
+          "number": "200+",
+          "label": "Workout Sessions"
+        },
+        "happyCustomers": {
+          "number": "148+",
+          "label": "Happy Customers"
+        },
+        "programDays": {
+          "number": "90",
+          "label": "Days of Program"
+        }
+      }
+    }
+  },
+  "about": {
+    "showcase": {
+      "title": "Transform Your Health Journey",
+      "subtitle": "Discover personalized wellness programs, expert guidance, and comprehensive health solutions designed to help you achieve your best life.",
+      "connectButton": "Start Your Journey"
+    },
+    "mission": {
+      "title": "Mission & Values",
+      "subtitle": "What drives our health and wellness community",
+      "trust": {
+        "title": "Trust",
+        "description": "Building reliable connections between clients and health professionals with secure consultations and verified credentials."
+      },
+      "quality": {
+        "title": "Quality",
+        "description": "Delivering top-notch wellness services through skilled professionals who take pride in their expertise."
+      },
+      "collaboration": {
+        "title": "Collaboration",
+        "description": "Encouraging open communication, feedback, and teamwork to achieve the best health outcomes."
+      }
+    },
+    "wellnessProcess": {
+      "title": "Wellness platform for transformation",
+      "subtitle": "Our health and wellness platform is designed to guide you through a journey of personal transformation. Through mindful practices, personalized guidance, and evidence-based techniques, we help you achieve optimal health, reduce stress, and cultivate lasting wellness habits.",
+      "steps": {
+        "step1": {
+          "title": "Initial Health Assessment",
+          "description": "We begin with a comprehensive health assessment to understand your current wellness status, lifestyle habits, and personal goals."
+        },
+        "step2": {
+          "title": "Personalized Wellness Plan",
+          "description": "Based on your assessment, we create a detailed wellness plan outlining nutrition strategies, exercise routines, and mindfulness practices."
+        },
+        "step3": {
+          "title": "Ongoing Support & Monitoring",
+          "description": "We provide continuous support through our wellness community, regular check-ins with health professionals, and access to resources and workshops."
+        }
+      }
+    },
+    "wellnessExpert": {
+      "title": "Meet Your Wellness Expert",
+      "subtitle": "I'm here to guide your wellness journey with personalized care and expertise.",
+      "expertName": "Hey, I'm Dr. Sarah Johnson, your Dedicated Wellness Coach",
+      "expertTagline": "I'M HERE TO GUIDE YOUR WELLNESS JOURNEY",
+      "expertDescription1": "With over 15 years of experience in holistic health and wellness, I'm passionate about crafting personalized wellness journeys that transform lives. My approach combines evidence-based nutrition, mindful movement, and stress management techniques to help you achieve optimal health and vitality.",
+      "expertDescription2": "Whether you're dreaming of feeling energized every morning, building sustainable healthy habits, or finding balance in your busy life, I'm here to take the guesswork out of wellness. Together, we'll create a plan that fits your lifestyle and helps you thrive in every aspect of your health journey.",
+      "ctaButton": "HOME ABOUT ME"
+    },
+    "aboutSection": {
+      "title": "About Us",
+      "description1": "We are a health and wellness platform that connects individuals with certified health professionals and wellness experts worldwide. From nutrition counseling to fitness training, mental health support to lifestyle coaching — our mission is to make achieving optimal health simple, accessible, and effective.",
+      "description2": "Whether you're looking to improve your physical health, manage stress, build healthy habits, or achieve specific wellness goals, we provide the tools, expertise, and support to help you succeed on your wellness journey.",
+      "highlights": {
+        "verifiedFreelancers": "Certified Professionals",
+        "securePayments": "Secure Consultations",
+        "globalTalentPool": "Global Health Network",
+        "support": "24/7 Support"
+      }
+    },
+    "journey": {
+      "title": "Our Journey",
+      "subtitle": "From a small idea to a thriving health and wellness community",
+      "timeline": {
+        "2018": {
+          "year": "2018",
+          "title": "The Idea",
+          "description": "Started as a simple vision to connect individuals with local health professionals."
+        },
+        "2020": {
+          "year": "2020",
+          "title": "Expanding Globally",
+          "description": "Opened doors for international health professionals and wellness experts to collaborate."
+        },
+        "2022": {
+          "year": "2022",
+          "title": "Building Trust",
+          "description": "Launched secure consultations, verification, and reviews for reliability."
+        },
+        "2024": {
+          "year": "2024",
+          "title": "Scaling the Platform",
+          "description": "Empowering thousands of individuals and health professionals to work together seamlessly."
+        }
+      },
+      "exploreButton": "Explore",
+      "whatMeansTitle": "What This Means for You",
+      "benefits": [
+        "Access to a global network of certified health professionals",
+        "Hassle-free and secure wellness consultations",
+        "Verified professionals with proven expertise",
+        "Collaboration tools for personalized wellness plans",
+        "Scalable support for both individual sessions and long-term programs",
+        "Dedicated 24/7 wellness support",
+        "Long-term partnerships for sustainable health transformation"
+      ],
+      "getInTouchButton": "Get in touch"
+    },
+    "healthProfessionals": {
+      "title": "Certified Health Professionals",
+      "subtitle": "Expert guidance for your wellness journey with qualified healthcare providers",
+      "certifiedBadge": "Licensed & Certified",
+      "mainDescription": "Our platform connects you with certified health professionals who provide personalized wellness guidance, nutrition counseling, fitness training, and mental health support to help you achieve your health goals.",
+      "purchaseButton": "Get Started",
+      "categories": {
+        "balanceBodyMind": {
+          "title": "Balance Body & Mind",
+          "description": "Comprehensive wellness programs that integrate physical fitness with mental health practices, meditation, and stress management techniques for holistic well-being."
+        },
+        "healthyDailyLife": {
+          "title": "Healthy Daily Life",
+          "description": "Personalized lifestyle coaching and daily habit formation strategies to help you maintain consistent healthy routines and sustainable wellness practices."
+        },
+        "nutritionStrategies": {
+          "title": "Nutrition Strategies",
+          "description": "Evidence-based nutrition counseling and meal planning services tailored to your specific health goals, dietary preferences, and nutritional requirements."
+        },
+        "workoutRoutines": {
+          "title": "Workout Routines",
+          "description": "Customized fitness programs designed by certified trainers to match your fitness level, goals, and schedule for optimal health and performance outcomes."
+        }
+      }
+    },
+    "ourTeam": {
+      "title": "Our Team",
+      "subtitle": "Meet our certified health professionals dedicated to your wellness journey",
+      "teamMembers": [
+        {
+          "name": "Jacob Spencer",
+          "role": "Body Balance Instructor",
+          "description": "Jacob specializes in holistic wellness approaches that integrate physical fitness with mental health practices. With over 8 years of experience, he helps clients achieve perfect balance between body and mind through personalized training programs.",
+          "image": "/images/63A5.jpg",
+          "socialLinks": {
+            "twitter": "#",
+            "facebook": "#",
+            "pinterest": "#",
+            "vimeo": "#"
+          }
+        },
+        {
+          "name": "Teresa Soto",
+          "role": "Yoga Dance Instructor",
+          "description": "Teresa combines the grace of dance with the mindfulness of yoga to create unique wellness experiences. Her innovative approach helps clients improve flexibility, strength, and inner peace through flowing movement sequences.",
+          "image": "/images/63A6.jpg",
+          "socialLinks": {
+            "twitter": "#",
+            "facebook": "#",
+            "pinterest": "#",
+            "vimeo": "#"
+          }
+        },
+        {
+          "name": "Lori Valdez",
+          "role": "Zumba Instructor",
+          "description": "Lori brings energy and enthusiasm to every session, making fitness fun and accessible for all levels. Her dynamic Zumba classes combine Latin dance rhythms with effective cardio workouts to help clients stay motivated and healthy.",
+          "image": "/images/63A7.jpg",
+          "socialLinks": {
+            "twitter": "#",
+            "facebook": "#",
+            "pinterest": "#",
+            "vimeo": "#"
+          }
+        }
+      ]
+    },
+    "cta": {
+      "tagline": "Ready to Transform Your Health?",
+      "title": "Start Your Wellness Journey",
+      "titleAccent": "Today",
+      "description": "Transform your life with our comprehensive health and wellness programs.",
+      "primaryButton": "Get Started Now",
+      "secondaryButton": "Explore Our Programs",
+      "trustIndicators": {
+        "certifiedProfessionals": {
+          "title": "Certified Professionals",
+          "description": "Licensed healthcare providers and wellness experts"
+        },
+        "provenResults": {
+          "title": "Proven Results",
+          "description": "Evidence-based programs with measurable outcomes"
+        },
+        "personalizedCare": {
+          "title": "Personalized Care",
+          "description": "Tailored programs designed for your unique needs"
+        }
+      },
+      "limitedOffer": {
+        "title": "Limited Time Offer",
+        "description": "Get your first consultation absolutely free! No commitment required.",
+        "button": "Claim Your Free Consultation"
+      }
+    }
+  },
+  "services": {
+    "showcase": {
+      "tagline": "Our Services",
+      "title": "Transform Your Future Through Education",
+      "subtitle": "Expert-led courses designed to help you achieve your goals.",
+      "exploreButton": "Explore Courses",
+      "reachOutButton": "Get Started"
+    },
+    "video": {
+      "notSupported": "Your browser does not support the video tag."
+    },
+    "offerings": {
+      "title": "Our Wellness Services",
+      "subtitle": "Comprehensive health and wellness programs tailored to your unique needs",
+      "startProjectButton": "Start Your Journey",
+      "cards": {
+        "websiteDevelopment": {
+          "title": "Sports Training",
+          "description": "Professional sports training programs and athletic development designed to maximize your performance potential."
+        },
+        "spaTherapies": {
+          "title": "Spa Therapies",
+          "description": "Professional spa treatments and wellness therapies designed to rejuvenate your mind, body, and soul."
+        },
+        "holisticHealing": {
+          "title": "Holistic Healing",
+          "description": "Transform your mind, body, and spirit through ancient wisdom and modern healing techniques."
+        },
+        "contentCopywriting": {
+          "title": "Wellness Coaching",
+          "description": "Life coaching and habit formation support to help you achieve sustainable lifestyle changes."
+        },
+        "digitalMarketing": {
+          "title": "Mindful Living",
+          "description": "Cultivate awareness, reduce stress, and create balance through mindful daily practices for a healthier, happier life."
+        },
+        "ongoingSupport": {
+          "title": "24/7 Wellness Support",
+          "description": "Continuous guidance, motivation, and support throughout your wellness journey."
+        },
+        "backDescription": "Ready to transform your health? Let's discuss your wellness goals and create a personalized plan for your success.",
+        "learnMoreButton": "Learn more"
+      }
+    },
+    "capabilities": {
+      "title": "Our Wellness Approach",
+      "subtitle": "Comprehensive health solutions tailored to your needs",
+      "uiux": {
+        "title": "Holistic Health Assessment",
+        "points": [
+          "Comprehensive health evaluation",
+          "Lifestyle analysis and goal setting",
+          "Personalized wellness roadmap"
+        ]
+      },
+      "frontend": {
+        "title": "Nutrition & Fitness Planning",
+        "points": [
+          "Custom meal plans and recipes",
+          "Personalized workout routines",
+          "Progress tracking and adjustments"
+        ]
+      },
+      "integration": {
+        "title": "Mental Health Integration",
+        "points": [
+          "Stress management techniques",
+          "Mindfulness and meditation",
+          "Emotional wellness support"
+        ]
+      },
+      "performance": {
+        "title": "Performance Optimization",
+        "points": [
+          "Energy level enhancement",
+          "Sleep quality improvement",
+          "Overall vitality boost"
+        ]
+      },
+      "testing": {
+        "title": "Health Monitoring",
+        "points": [
+          "Regular health check-ups",
+          "Biometric tracking",
+          "Progress evaluation"
+        ]
+      },
+      "dx": {
+        "title": "Wellness Experience",
+        "points": [
+          "User-friendly wellness apps",
+          "Seamless health tracking",
+          "Intuitive progress visualization"
+        ]
+      }
+    },
+    "infoSection": {
+      "courses": {
+        "title": "OUR COURSES",
+        "description": "We are very happy to introduce many dynamic courses which includes many new and great features happy to...",
+        "feature1": "Better designed programs for you",
+        "feature2": "Online Availability to sources",
+        "feature3": "Helping Board in your learning management",
+        "button": "FIND OUT MORE!"
+      },
+      "teachers": {
+        "title": "OUR TEACHERS",
+        "description": "We have got some best teachers available in town who can help you to polish your skills as much as you can ...",
+        "feature1": "Better designed programs for you",
+        "feature2": "Online Availability to sources",
+        "feature3": "Helping Board in your learning management",
+        "button": "MEET OUR TEACHERS!"
+      },
+      "admission": {
+        "title": "ADMISSION PROCCESS",
+        "description": "We are happy to tell you that we are accepting new addmissions for new batch so dont delay get ...",
+        "feature1": "Find a course best suits your skills",
+        "feature2": "Attend the seminar related to that course",
+        "feature3": "Helping Board in your learning management",
+        "button": "GET ENROLLED!"
+      }
+    },
+    "workingProcess": {
+      "badge": "A step of process",
+      "title": "Our Working Process",
+      "step1": {
+        "title": "Choose A Service",
+        "description": "Explore our wide range of courses and select one that perfectly matches your skills and career goals."
+      },
+      "step2": {
+        "title": "Online Assignment",
+        "description": "Complete your enrollment online with our easy-to-use registration system and get instant access to materials."
+      },
+      "step3": {
+        "title": "Request A Meeting",
+        "description": "Schedule a one-on-one consultation with our expert instructors to discuss your learning path and objectives."
+      },
+      "step4": {
+        "title": "Get Solutions",
+        "description": "Receive personalized guidance, expert support, and practical solutions tailored to your educational journey."
+      }
+    },
+    "packages": {
+      "title": "Wellness Packages",
+      "subtitle": "Flexible plans for your health journey",
+      "choosePlanButton": "Choose plan",
+      "basic": {
+        "title": "Basic Wellness",
+        "description": "Essential health services for getting started on your wellness journey.",
+        "badge": "Best for beginners",
+        "features": {
+          "bugFixing": "Health assessment",
+          "uiChanges": "Basic nutrition guidance",
+          "landingPage": "Simple wellness plan"
+        }
+      },
+      "pro": {
+        "title": "Pro Wellness",
+        "description": "Comprehensive wellness support with regular check-ins.",
+        "badge": "Best for active individuals",
+        "features": {
+          "development": "Complete wellness program",
+          "design": "Personalized fitness plan",
+          "progressCalls": "Weekly progress calls"
+        }
+      },
+      "dedicated": {
+        "title": "Dedicated Wellness Coach",
+        "description": "Your personal wellness coach for ongoing health support.",
+        "badge": "Best for long-term health",
+        "features": {
+          "prioritySupport": "Priority support",
+          "retainer": "Monthly wellness plan",
+          "flexibleScope": "Flexible program & adjustments"
+        }
+      }
+    },
+    "caseStudies": {
+      "title": "Wellness Success Stories",
+      "subtitle": "Showcasing health transformations across different wellness journeys",
+      "workWithMeButton": "Start Your Journey",
+      "projects": {
+        "mobileApp": "Mobile Wellness App",
+        "contentWriting": "Nutrition Education Program",
+        "digitalMarketing": "Health Awareness Campaign",
+        "uiuxDesign": "Wellness Platform Design",
+        "seo": "Health Content Strategy",
+        "branding": "Wellness Brand Identity"
+      }
+    },
+    "cta": {
+      "title": "Learn from the best. Learn on your schedule.",
+      "subtitle": "Discover thousands of online courses from top universities around the world. Anytime, anywhere, at your own pace.",
+      "button": "Enroll Now",
+      "exploreButton": "View All Services",
+      "benefits": {
+        "verifiedProfessionals": "Certified Expert Instructors",
+        "onTimeDelivery": "Personalized Learning Paths",
+        "affordablePricing": "Flexible Payment Options",
+        "flexibleCollaboration": "24/7 Learning Support"
+      },
+      "badges": {
+        "personalizedSupport": "Personalized Learning",
+        "growthFocusedTools": "Career‑Focused Skills",
+        "safeConfidential": "Secure & Certified"
+      },
+      "consultationImage": "Education consultation session"
+    }
+  },
+  "contact": {
+    "showcase": {
+      "title": "Get In Touch",
+      "subtitle": "Ready to start learning? Let's talk about your goals and how we can help.",
+      "contactButton": "Contact"
+    },
+    "hero": {
+      "title": "Connect With Expert Educators",
+      "subtitle": "Get personalized academic support across all subjects.",
+      "primaryCta": "Start your learning journey"
+    },
+    "form": {
+      "title": "Get Personalized Learning Support",
+      "subtitle": "Tell us about your learning goals and we'll create a tailored plan for you.",
+      "successMessage": "Thank you! We received your message and will reach out shortly.",
+      "fullName": "Full Name",
+      "fullNamePlaceholder": "e.g., Alex Johnson",
+      "emailAddress": "Email",
+      "emailPlaceholder": "you@example.com",
+      "phoneNumber": "Phone (optional)",
+      "phonePlaceholder": "+1 555 000 1234",
+      "subject": "Learning Topic",
+      "subjectPlaceholder": "Select a topic",
+      "subjectOptions": {
+        "nutrition": "Mathematics & Sciences",
+        "fitness": "Languages & Literature",
+        "mental": "Technology & Programming",
+        "sleep": "Business & Economics",
+        "chronic": "Arts & Humanities",
+        "general": "General Inquiry"
+      },
+      "message": "Tell us about your learning goals",
+      "messagePlaceholder": "Share your current level, goals, preferences, or timelines.",
+      "consent": "I agree to the processing of my information in accordance with the privacy policy.",
+      "sendMessage": "Send Message",
+      "sendingMessage": "Sending…",
+      "avgResponse": "Average response time: under 24 hours",
+      "errors": {
+        "name": "Please enter your full name.",
+        "emailRequired": "Please enter your email address.",
+        "emailInvalid": "Please enter a valid email address.",
+        "subject": "Please select a learning topic.",
+        "message": "Please describe your needs or questions.",
+        "consent": "Please agree to our privacy policy."
+      }
+    },
+    "why": {
+      "title": "Why reach out?",
+      "subtitle": "Get a learning plan you can stick to, backed by qualified educators and ongoing support.",
+      "cards": {
+        "plansTitle": "Personalized plans",
+        "plansDesc": "Customized learning paths across all subjects tailored to your needs.",
+        "expertsTitle": "Certified educators",
+        "expertsDesc": "Work with qualified teachers and subject matter experts.",
+        "followupsTitle": "Flexible sessions",
+        "followupsDesc": "Chat, email, or video lessons to keep you on track.",
+        "habitsTitle": "Effective learning",
+        "habitsDesc": "Proven study methods designed for your learning style."
+      }
+    },
+    "map": {
+      "title": "Find us and get connected",
+      "subtitle": "Join online classes worldwide or visit our local learning centers."
+    },
+    "contactInfo": {
+      "title": "Ways to reach our support team",
+      "subtitle": "Prefer talking to a person? Contact us through the options below.",
+      "phone": "Phone",
+      "phoneNumber": "+1 (800) 555-0134",
+      "phoneHours": "Mon–Sat, 8am–8pm",
+      "email": "Email",
+      "emailAddress": "support@education.example",
+      "emailResponse": "We reply within 24 hours",
+      "office": "Office",
+      "officeAddress": "123 Education Ave, Learning District",
+      "officeCity": "Melbourne, VIC"
+    },
+    "ctaBanner": {
+      "tag": "Learn Smarter, Grow Faster",
+      "title": "Transform Your Learning Journey Today",
+      "desc": "Expert educational guidance tailored to your learning goals.",
+      "ctaPrimary": "Start Learning",
+      "ctaCall": "Call Now",
+      "highlights": {
+        "expertsTitle": "Expert Coaches",
+        "expertsDesc": "Certified professionals",
+        "supportTitle": "24/7 Support",
+        "supportDesc": "Always available",
+        "resultsTitle": "Proven Results",
+        "resultsDesc": "95% success rate",
+        "plansTitle": "Personal Plans",
+        "plansDesc": "Tailored to you"
+      }
+    },
+    "faq": {
+      "tag": "Frequently Asked Questions",
+      "title": "Get Clear Answers About Our Learning Programs",
+      "subtitle": "Starting your learning journey can bring up many questions—and that's perfectly normal. Below, we answer some of the most common ones to help you feel informed and confident.",
+      "ctaButton": "Ask A New Question",
+      "bottomTitle": "Still Have Questions?",
+      "bottomText": "Our education experts are here to help guide you on your journey to academic success.",
+      "questions": [
+        {
+          "question": "What types of learning programs do you offer?",
+          "answer": "We offer comprehensive learning programs including personalized tutoring, test preparation, skill development, language learning, and academic coaching. Our programs are tailored to your individual needs and learning goals."
+        },
+        {
+          "question": "Do I need any prerequisites to join your programs?",
+          "answer": "No prerequisites are required for most of our learning programs. We work with students at all levels, from beginners to advanced learners. We'll assess your current level and create a personalized learning path for you."
+        },
+        {
+          "question": "How do I know which program is right for me?",
+          "answer": "We start with a comprehensive learning assessment to understand your current level, goals, and learning style. Based on this evaluation, our certified educators will recommend the most suitable program for your specific needs."
+        },
+        {
+          "question": "Are your programs available online or in-person?",
+          "answer": "We offer both online and in-person learning options to suit your preferences. Our online classes provide flexibility while maintaining high-quality instruction, and our learning centers offer immersive educational experiences."
+        },
+        {
+          "question": "How long do the programs typically last?",
+          "answer": "Program duration varies based on your goals and learning pace. Our programs range from 6-week intensive courses to ongoing semester-long programs, with flexibility to adjust based on your progress and needs."
+        }
+      ]
+    },
+    "video": {
+      "notSupported": "Your browser does not support the video tag."
+    }
+  },
+  "spaTherapies": {
+    "showcase": {
+      "title": "React & Redux",
+      "subtitle": "Build scalable UIs with predictable state management using React and Redux.",
+      "connectButton": "connect"
+    },
+    "hero": {
+      "tagline": "SPA THERAPIES SERVICES",
+      "title": "Rejuvenate Your Wellbeing",
+      "description": "We specialize in comprehensive spa therapy programs tailored for complete relaxation and wellness. From deep tissue massage to aromatherapy treatments, our therapeutic services are designed to reduce stress, improve circulation, and restore balance — helping you achieve optimal health and inner peace.",
+      "features": {
+        "professionalTherapists": "Professional Therapists",
+        "personalizedTreatments": "Personalized Treatments",
+        "holisticApproach": "Holistic Approach",
+        "relaxingEnvironment": "Relaxing Environment"
+      },
+      "bookSessionButton": "Book Your Session",
+      "learnMoreButton": "Learn More"
+    },
+    "faq": {
+      "tag": "Spa Therapies FAQ",
+      "title": "Spa Therapies FAQ",
+      "subtitle": "",
+      "questions": [
+        {
+          "question": "What types of spa treatments do you offer?",
+          "answer": "We offer a comprehensive range of spa therapies including deep tissue massage, aromatherapy, hot stone therapy, facial treatments, body wraps, reflexology, couples massage, and wellness packages. Each treatment is customized to meet your specific needs and wellness goals."
+        },
+        {
+          "question": "Do I need to book appointments in advance?",
+          "answer": "Yes, we recommend booking appointments in advance to ensure availability, especially for popular treatments like couples massage and wellness packages. You can book online through our website or call us directly to schedule your session."
+        },
+        {
+          "question": "What should I expect during my first spa visit?",
+          "answer": "During your first visit, we'll conduct a brief consultation to understand your wellness goals and any specific areas of concern. Our therapists will explain the treatment process and ensure you're completely comfortable throughout your session."
+        },
+        {
+          "question": "Are your therapists licensed and certified?",
+          "answer": "Absolutely! All our therapists are fully licensed and certified professionals with extensive training in various spa therapy techniques. We maintain the highest standards of safety and professionalism in all our treatments."
+        },
+        {
+          "question": "How long do spa treatments typically last?",
+          "answer": "Treatment duration varies depending on the service. Massage sessions typically range from 60-90 minutes, facial treatments are usually 60 minutes, and wellness packages can last 2-3 hours. We'll discuss timing options when you book your appointment."
+        }
+      ]
+    },
+    "testimonials": {
+      "title": "Client Testimonials",
+      "subtitle": "Hear from our satisfied clients about their transformative spa experiences",
+      "clients": {
+        "client1": {
+          "name": "Sarah Mitchell",
+          "role": "Regular Client",
+          "content": "The deep tissue massage was absolutely incredible. The therapist was professional and really understood my muscle tension issues. I left feeling completely relaxed and rejuvenated."
+        },
+        "client2": {
+          "name": "Jennifer Lee",
+          "role": "Wellness Enthusiast",
+          "content": "The aromatherapy treatment was a game-changer for my stress levels. The calming scents and expert techniques helped me achieve a level of relaxation I haven't felt in years."
+        },
+        "client3": {
+          "name": "Maria Rodriguez",
+          "role": "Couples Package Client",
+          "content": "My husband and I enjoyed the couples massage package, and it was perfect for our anniversary. The romantic setting and synchronized treatments created an unforgettable experience."
+        },
+        "client4": {
+          "name": "Amanda Wilson",
+          "role": "Facial Treatment Client",
+          "content": "The facial treatment left my skin glowing and feeling incredibly soft. The therapist's knowledge of skincare and gentle techniques made it both relaxing and effective."
+        }
+      }
+    },
+      "services": {
+      "title": "Spa Therapy Services",
+      "subtitle": "Professional wellness treatments designed to restore balance and promote healing",
+      "deepTissueMassage": "Deep Tissue Massage",
+      "aromatherapy": "Aromatherapy",
+      "hotStoneTherapy": "Hot Stone Therapy",
+      "facialTreatments": "Facial Treatments",
+      "bodyWraps": "Body Wraps",
+      "reflexology": "Reflexology",
+      "couplesMassage": "Couples Massage",
+      "wellnessPackages": "Wellness Packages"
+    },
+    "cta": {
+      "title": "Let's Restore Your Inner Balance",
+      "subtitle": "From relaxation to rejuvenation, we create spa experiences that nurture your wellbeing.",
+      "startProjectButton": "Book Your Session",
+      "viewServicesButton": "View Services"
+    }
+  },
+  "contentCopywriting": {
+    "showcase": {
+      "title": "Content & Copywriting",
+      "subtitle": "Engaging blog posts and SEO content that drive traffic",
+      "connectButton": "connect"
+    },
+    "hero": {
+      "tagline": "CONTENT COPYWRITING SERVICES",
+      "title": "Engage Audiences with Persuasive Copy",
+      "description": "Our expert copywriting services help businesses communicate clearly, build trust, and drive action. From website content and blogs to product descriptions and ad copy, we craft words that connect with your audience, strengthen your brand voice, and inspire results."
+    },
+    "serviceOverview": {
+      "title": "Content That Converts",
+      "description": "I create compelling content that engages your audience, improves your search rankings, and drives meaningful results. From blog posts to product descriptions, every piece is crafted to achieve your business goals.",
+      "features": {
+        "seoOptimized": "SEO-optimized content for better rankings",
+        "engagingCopy": "Engaging copy that converts visitors",
+        "consistentBrand": "Consistent brand voice and messaging"
+      },
+      "contentFeatures": {
+        "title": "Content Services",
+        "blogPosts": "Blog posts and articles",
+        "productDescriptions": "Product descriptions",
+        "websiteCopy": "Website copy",
+        "emailMarketing": "Email marketing content",
+        "socialMedia": "Social media content"
+      }
+    },
+    "process": {
+      "title": "Copywriting Process",
+      "subtitle": "A clear and collaborative approach to deliver impactful, brand-aligned content",
+      "steps": {
+        "research": {
+          "title": "Research",
+          "description": "Understanding your brand, audience, and content goals"
+        },
+        "strategy": {
+          "title": "Strategy",
+          "description": "Defining tone, messaging style, and content structure"
+        },
+        "writing": {
+          "title": "Writing",
+          "description": "Crafting persuasive, engaging, and SEO-friendly copy"
+        },
+        "refinement": {
+          "title": "Refinement",
+          "description": "Editing, proofreading, and finalizing content for publishing"
+        }
+      }
+    },
+    "tools": {
+      "title": "Tools & Skills I Use",
+      "subtitle": "Professional tools and skills to craft engaging, persuasive, and impactful content",
+      "skills": {
+        "seoWriting": "SEO Writing",
+        "contentStrategy": "Content Strategy",
+        "storytelling": "Storytelling",
+        "brandVoice": "Brand Voice",
+        "marketResearch": "Market Research",
+        "editingProofreading": "Editing & Proofreading",
+        "socialMediaCopy": "Social Media Copy",
+        "emailMarketing": "Email Marketing"
+      }
+    },
+    "cta": {
+      "title": "Let's Build Something Extraordinary",
+      "subtitle": "From concept to launch, we craft digital experiences that inspire action.",
+      "startProjectButton": "Start Your Project",
+      "viewServicesButton": "View Services"
+    }
+  },
+  "holisticHealing": {
+    "showcase": {
+      "title": "Web Development",
+      "subtitle": "Design and build modern, responsive websites and apps with cutting‑edge technologies.",
+      "connectButton": "connect",
+      "exploreServicesButton": "Explore Services"
+    },
+    "hero": {
+      "tagline": "HOLISTIC HEALING SERVICES",
+      "title": "Awaken Your Inner Healer",
+      "description": "We specialize in comprehensive holistic healing programs that address the whole person — mind, body, and spirit. From energy healing and chakra balancing to crystal therapy and spiritual guidance, our transformative services are designed to restore balance, promote healing, and awaken your highest potential.",
+      "features": {
+        "energyHealing": "Energy Healing",
+        "chakraBalancing": "Chakra Balancing",
+        "crystalTherapy": "Crystal Therapy",
+        "spiritualGuidance": "Spiritual Guidance"
+      },
+      "getStartedButton": "Begin Your Journey",
+      "viewServicesButton": "View Services",
+      "learnMoreButton": "Learn More"
+    },
+    "faq": {
+      "tag": "Holistic Healing FAQ",
+      "title": "Holistic Healing FAQ",
+      "subtitle": "",
+      "questions": [
+        {
+          "question": "What is holistic healing and how does it work?",
+          "answer": "Holistic healing is an approach that treats the whole person — mind, body, and spirit — rather than just symptoms. It works by addressing the root causes of imbalance through various techniques like energy healing, chakra balancing, crystal therapy, and spiritual guidance to restore harmony and promote natural healing."
+        },
+        {
+          "question": "What types of holistic healing services do you offer?",
+          "answer": "We offer a comprehensive range of holistic healing services including energy healing, chakra balancing, crystal therapy, Reiki healing, meditation guidance, sound therapy, aura cleansing, and spiritual counseling. Each session is personalized to meet your specific needs and healing goals."
+        },
+        {
+          "question": "How long does a typical healing session last?",
+          "answer": "Healing sessions typically last 60-90 minutes, depending on the type of treatment and your specific needs. We begin with a consultation to understand your concerns and goals, then tailor the session accordingly. Some intensive healing packages may last 2-3 hours for deeper transformation work."
+        },
+        {
+          "question": "Do I need to prepare anything before my healing session?",
+          "answer": "We recommend wearing comfortable, loose-fitting clothing and avoiding heavy meals before your session. It's helpful to come with an open mind and clear intentions for your healing. We'll provide guidance on any specific preparations needed for your particular treatment."
+        },
+        {
+          "question": "Are holistic healing practices safe and effective?",
+          "answer": "Yes, holistic healing practices are generally safe when performed by trained practitioners. Our healers are certified and experienced professionals who use gentle, non-invasive techniques. While these practices complement traditional medicine, they should not replace necessary medical treatment."
+        }
+      ]
+    },
+    "testimonials": {
+      "title": "Client Testimonials",
+      "subtitle": "Hear from our clients about their web development results",
+      "clients": {
+        "client1": {
+          "name": "Emma Martinez",
+          "role": "Startup Founder",
+          "content": "Our responsive web app launched on time and looks incredible across devices. The React + Node stack is fast, the Lighthouse scores are in the 90s, and organic traffic improved thanks to solid SEO fundamentals."
+        },
+        "client2": {
+          "name": "James Stone",
+          "role": "E‑commerce Manager",
+          "content": "We migrated to a modern front end and optimized our checkout flow. Page load dropped to under 2s and conversion lifted by 22% within the first month."
+        },
+        "client3": {
+          "name": "Rachel Kim",
+          "role": "Product Lead",
+          "content": "They built a reusable React component library with excellent documentation and accessibility. Shipping features is now faster and our UI is consistent across products."
+        },
+        "client4": {
+          "name": "Lisa Thompson",
+          "role": "Nonprofit Director",
+          "content": "Our site redesign increased donations and made content updates simple with a CMS workflow. Hosting on Vercel gives us reliability and easy scalability."
+        }
+      }
+    },
+      "services": {
+      "title": "Holistic Healing Services",
+      "subtitle": "Ancient wisdom meets modern healing for complete mind-body-spirit wellness",
+      "energyHealing": "Energy Healing",
+      "chakraBalancing": "Chakra Balancing",
+      "crystalTherapy": "Crystal Therapy",
+      "reikiHealing": "Reiki Healing",
+      "meditationGuidance": "Meditation Guidance",
+      "soundTherapy": "Sound Therapy",
+      "auraCleansing": "Aura Cleansing",
+      "spiritualCounseling": "Spiritual Counseling"
+    },
+    "cta": {
+      "title": "Build and Launch Your Web App",
+      "subtitle": "From wireframes to production, we design, develop, and deploy fast, accessible, SEO‑friendly websites.",
+      "startProjectButton": "Start Your Project",
+      "viewServicesButton": "View Services"
+    }
+  },
+  "nutritionPlansPage": {
+    "showcase": {
+      "bookConsultation": "Book Nutrition Consultation"
+    },
+    "hero": {
+      "title": "Personalized Nutrition Plans",
+      "description": "Custom meal plans, macro tracking, and coaching to help you achieve weight loss, muscle building, or metabolic health goals — built around your lifestyle and food preferences.",
+      "benefits": {
+        "dietPlans": "Diet Plans for Every Goal",
+        "macroGuidance": "Macro & Calorie Guidance",
+        "weeklyCheckins": "Weekly Check-ins",
+        "habitBuilding": "Sustainable Habit Building"
+      },
+      "startPlanButton": "Start Your Plan",
+      "learnMoreButton": "Learn More"
+    },
+    "faq": {
+      "badge": "Nutrition FAQ",
+      "title": "Everything You Need to Know",
+      "questions": {
+        "q1": {
+          "question": "What's included in a personalized nutrition plan?",
+          "answer": "Your personalized plan includes: detailed meal plans with recipes, macro and calorie breakdowns, grocery shopping lists, meal prep guidance, portion control tips, and weekly progress tracking with adjustments based on your results."
+        },
+        "q2": {
+          "question": "Can you accommodate dietary restrictions and preferences?",
+          "answer": "Absolutely! We create plans for all dietary needs including vegetarian, vegan, keto, paleo, gluten-free, dairy-free, diabetic-friendly, PCOS-specific, and cultural/regional cuisines like Indian, Mediterranean, or Asian."
+        },
+        "q3": {
+          "question": "How soon will I see results with a nutrition plan?",
+          "answer": "Most clients notice improved energy levels within 1-2 weeks. Visible changes in weight, body composition, or health markers typically appear within 3-4 weeks when following the plan consistently."
+        },
+        "q4": {
+          "question": "Do I need to buy expensive supplements or specialty foods?",
+          "answer": "No! Our plans prioritize whole foods accessible from your local grocery store. Supplements are recommended only when medically necessary or if there are specific deficiencies. We focus on sustainable, real-food-based nutrition."
+        },
+        "q5": {
+          "question": "Will I get ongoing support and plan adjustments?",
+          "answer": "Yes! You receive weekly or bi-weekly check-ins via chat/call, ongoing plan modifications based on your progress, lifestyle changes, and feedback. We adapt your plan as your body and goals evolve."
+        }
+      }
+    },
+    "testimonials": {
+      "title": "Success Stories from Our Clients",
+      "subtitle": "Real transformations from people who trusted us with their nutrition journey",
+      "client1": {
+        "name": "Sarah Patel",
+        "role": "Lost 15kg in 4 months",
+        "content": "The personalized meal plans made all the difference. I never felt deprived, and the weekly check-ins kept me accountable. Best investment in my health!"
+      },
+      "client2": {
+        "name": "Raj Kumar",
+        "role": "Built muscle & improved energy",
+        "content": "As a vegetarian, I struggled to meet my protein goals. The customized plan with Indian meals helped me gain lean muscle while enjoying the food I love."
+      },
+      "client3": {
+        "name": "Maya Ahmed",
+        "role": "Reversed pre-diabetes",
+        "content": "The nutrition guidance was evidence-based and easy to follow. My blood sugar levels normalized in 3 months, and I feel more energetic than ever."
+      },
+      "client4": {
+        "name": "David Lee",
+        "role": "Corporate professional",
+        "content": "With a hectic work schedule, I needed practical solutions. The meal prep guidance and quick recipes fit perfectly into my busy lifestyle."
+      }
+    },
+    "programs": {
+      "title": "Our Specialized Nutrition Programs",
+      "subtitle": "Comprehensive nutrition solutions for every health goal",
+      "list": {
+        "weightLoss": "Weight Loss Meal Plans",
+        "muscleBuilding": "Muscle Building Nutrition",
+        "keto": "Keto & Low-Carb Diets",
+        "diabetic": "Diabetic Diet Plans",
+        "pcos": "PCOS Diet Management",
+        "cardiac": "Cardiac Care Nutrition",
+        "prenatal": "Prenatal Nutrition",
+        "fasting": "Intermittent Fasting Plans"
+      }
+    },
+    "cta": {
+      "title": "Ready to Transform Your Nutrition?",
+      "description": "Get a plan that fits your goals, schedule, and taste. Start feeling better, eating smarter, and living healthier — one meal at a time.",
+      "consultationButton": "Get Your Free Consultation",
+      "servicesButton": "Explore Services"
+    }
+  },
+  "blogPage": {
+    "showcase": {
+      "tagline": "",
+      "title": "Transform Your Health Journey",
+      "subtitle": "Personalized programs, certified experts, and tools to improve your mind and body.",
+      "subscribeButton": "Explore Programs"
+    },
+    "learnYourWay": {
+      "tagline": "Learn how you want, where you want",
+      "title": "The world's largest selection of online courses",
+      "description": "Millions of people have used Kingster to decide which online course to take. We aggregate courses from many universities to help you find the best courses on almost any subject, wherever they exist. Our goal is to make online education work for everyone.",
+      "features": {
+        "privateClasses": "Private Classes",
+        "smallGroups": "Small Groups",
+        "lifetimeAccess": "Lifetime Access",
+        "onlineTutoring": "Online Tutoring"
+      }
+    },
+    "featuredArticles": {
+      "title": "Featured Articles",
+      "subtitle": "Our most popular and insightful posts"
+    },
+    "latestNews": {
+      "title": "Latest News",
+      "subtitle": "Stay updated with the latest education insights and learning trends"
+    },
+    "takeCharge": {
+      "title": "Take Charge Of Your Learning",
+      "subtitle": "Transform your educational journey with our comprehensive approach to learning and skill development",
+      "connect": {
+        "title": "Connect",
+        "description": "Build meaningful connections with educators and peers through collaborative learning and interactive online platforms."
+      },
+      "goNatural": {
+        "title": "Learn Naturally",
+        "description": "Embrace personalized learning paths and adaptive content that matches your unique learning style and pace."
+      },
+      "scheduleExercise": {
+        "title": "Schedule Learning",
+        "description": "Create consistent study routines that fit your lifestyle and help you achieve your educational goals efficiently."
+      },
+      "celebrateSuccess": {
+        "title": "Celebrate Success",
+        "description": "Acknowledge your achievements and milestones on your journey to knowledge mastery and academic excellence."
+      }
+    },
+    "blogPosts": {
+      "takeCharge": {
+        "title": "The Future of Online Education",
+        "excerpt": "Discover how digital learning platforms are revolutionizing education worldwide. Learn about innovative teaching methods, interactive technologies, and personalized learning experiences that are shaping the future of education. Explore how AI-powered tools and adaptive learning systems help students achieve their academic goals faster and more effectively.",
+        "category": "Education Technology",
+        "author": "Dr. Emily Richardson",
+        "date": "March 15, 2025",
+        "readTime": "8 min read"
+      },
+      "getMotivated": {
+        "title": "Effective Study Strategies for Success",
+        "excerpt": "Explore proven techniques to maximize your learning potential and retain information more effectively. From time management tips to evidence-based study methods that boost academic performance. Discover the science behind effective learning, memory techniques, and how to create study habits that lead to long-term academic success and knowledge retention.",
+        "category": "Learning Tips",
+        "author": "Prof. Michael Zhang",
+        "date": "March 12, 2025",
+        "readTime": "12 min read"
+      },
+      "boostMetabolism": {
+        "title": "Building Skills for the Digital Age",
+        "excerpt": "Unlock the essential skills needed to thrive in today's digital economy. From coding and data analysis to creative thinking and digital literacy. Learn about the most in-demand skills, how to develop them through online courses, and strategies for staying relevant in a rapidly evolving job market. Master the art of continuous learning and professional development.",
+        "category": "Career Development",
+        "author": "Sarah Williams, EdD",
+        "date": "March 10, 2025",
+        "readTime": "10 min read"
+      },
+      "gettingStarted": {
+        "title": "Getting Started as a Freelancer",
+        "excerpt": "A step-by-step guide to landing your first project online.",
+        "category": "Freelancing",
+        "author": "Sarah Johnson",
+        "date": "Dec 15, 2024",
+        "readTime": "8 min read"
+      },
+      "highPayingClients": {
+        "title": "How to Attract High-Paying Clients",
+        "excerpt": "Proven strategies to build trust.",
+        "category": "Client Acquisition",
+        "author": "Mike Chen",
+        "date": "Dec 12, 2024",
+        "readTime": "12 min read"
+      },
+      "multipleProjects": {
+        "title": "Balancing Multiple Projects",
+        "excerpt": "Time management hacks every freelancer should know.",
+        "category": "Productivity",
+        "author": "Emma Davis",
+        "date": "Dec 10, 2024",
+        "readTime": "10 min read"
+      }
+    },
+    "categories": {
+      "all": "All Posts",
+      "wellness": "Education Technology",
+      "motivation": "Learning Tips",
+      "nutrition": "Career Development"
+    },
+    "whyChoosePlatform": {
+      "title": "Why Choose Our Wellness Platform?",
+      "subtitle": "Built for members to learn, grow, and thrive in health",
+      "features": {
+        "globalTalent": {
+          "title": "Certified Experts",
+          "description": "Connect with licensed health professionals and wellness coaches."
+        },
+        "securePayments": {
+          "title": "Secure & Private",
+          "description": "Confidential consultations and secure data handling."
+        },
+        "verifiedClients": {
+          "title": "Evidence-Based",
+          "description": "Programs grounded in proven health and wellness practices."
+        },
+        "support24x7": {
+          "title": "24/7 Support",
+          "description": "We're here around the clock to support your journey."
+        },
+        "skillMatching": {
+          "title": "Personalized Plans",
+          "description": "Tailored programs that fit your goals and lifestyle."
+        },
+        "portfolioShowcase": {
+          "title": "Progress Tracking",
+          "description": "Track your improvements and celebrate milestones."
+        }
+      }
+    },
+    "trendingTopics": {
+      "title": "Shaping Tomorrow's Education Today",
+      "subtitle": "Explore the trends transforming digital learning",
+      "topics": [
+        "AI in Education 2025",
+        "Personalized Learning Paths",
+        "Digital Skills & Literacy",
+        "Online Course Innovation",
+        "Future of Remote Learning"
+      ]
+    },
+    "authors": {
+      "title": "Meet Our Education Experts",
+      "subtitle": "Experienced educators dedicated to your learning success",
+      "sarah": {
+        "name": "Dr. Sarah Mitchell",
+        "role": "Educational Technology Specialist",
+        "bio": "15+ years helping learners achieve academic excellence through innovative educational methods and digital learning strategies",
+        "expertise": ["EdTech Innovation", "Curriculum Design", "Learning Analytics"]
+      },
+      "mike": {
+        "name": "Mike Rodriguez",
+        "role": "Online Learning Instructor & Course Developer",
+        "bio": "Expert in creating engaging online courses and interactive learning experiences that help students master complex subjects",
+        "expertise": ["Course Development", "Student Engagement", "Assessment Design"]
+      },
+      "emma": {
+        "name": "Emma Thompson",
+        "role": "Learning Psychology Expert & Student Success Coach",
+        "bio": "Specialized in learning strategies, study techniques, and helping students develop effective habits for academic success",
+        "expertise": ["Learning Psychology", "Study Methods", "Academic Coaching"]
+      }
+    },
+    "cta": {
+      "title": "Take the Next Step in Your Learning Journey",
+      "description": "Transform your education with expert courses and insights.",
+      "startFreelancingButton": "Start Learning",
+      "learnMoreButton": "Explore Courses",
+      "trustIndicator": "50K+ learners achieved their goals",
+      "imageLabels": {
+        "mainImage": {
+          "title": "Quality Education",
+          "subtitle": "Expert Instructors"
+        },
+        "nutrition": "Online Courses",
+        "fitness": "Skill Development"
+      }
+    }
+  },
+  "ongoingSupport": {
+    "showcase": {
+      "title": "Ongoing Support",
+      "subtitle": "Website maintenance, updates, and long-term collaboration.",
+      "connectButton": "connect"
+    },
+    "hero": {
+      "tagline": "ONGOING SUPPORT SERVICES",
+      "title": "Reliable Business Support",
+      "description": "We don't just deliver and disappear—we stay with you every step of the way. Our ongoing support services ensure your systems, websites, and digital tools continue to perform at their best. From regular updates and troubleshooting to proactive monitoring and quick assistance, we've got you covered so you can focus on growing your business with confidence."
+    },
+    "serviceOverview": {
+      "title": "Long-Term Partnership",
+      "description": "I provide ongoing support and maintenance to ensure your website continues to perform at its best. From regular updates to emergency fixes, you can count on reliable support that keeps your business running smoothly.",
+      "features": {
+        "emergencySupport": "24/7 emergency support",
+        "securityUpdates": "Regular security updates",
+        "performanceMonitoring": "Performance monitoring and optimization"
+      },
+      "supportServices": {
+        "title": "Support Services",
+        "websiteMaintenance": "Website maintenance",
+        "securityUpdates": "Security updates",
+        "contentUpdates": "Content updates",
+        "performanceOptimization": "Performance optimization",
+        "technicalSupport": "Technical support"
+      }
+    },
+    "process": {
+      "title": "Development Process",
+      "subtitle": "A streamlined approach to deliver your website and keep it running smoothly",
+      "steps": {
+        "discovery": {
+          "title": "Discovery",
+          "description": "Understanding your business, goals, and target audience"
+        },
+        "design": {
+          "title": "Design",
+          "description": "Creating wireframes and visual designs for approval"
+        },
+        "development": {
+          "title": "Development",
+          "description": "Building your website with clean, optimized, and scalable code"
+        },
+        "ongoingSupport": {
+          "title": "Ongoing Support",
+          "description": "Continuous updates, security monitoring, and technical assistance to keep your website running smoothly"
+        }
+      }
+    },
+    "solutions": {
+      "title": "Ongoing Support",
+      "subtitle": "Beyond launch, we ensure your website stays secure, updated, and optimized for growth.",
+      "services": {
+        "regularUpdates": "Regular Updates",
+        "securityMonitoring": "Security Monitoring",
+        "performanceOptimization": "Performance Optimization",
+        "technicalSupport": "Technical Support"
+      },
+      "serviceDescriptions": {
+        "regularUpdatesDesc": "Keep your website updated with the latest features and fixes.",
+        "securityMonitoringDesc": "Continuous monitoring to protect your site from threats.",
+        "performanceOptimizationDesc": "Ensure your website runs smoothly and loads fast.",
+        "technicalSupportDesc": "Quick assistance whenever you face technical challenges."
+      }
+    },
+    "cta": {
+      "title": "Let's Build Something Extraordinary",
+      "subtitle": "From concept to launch, we craft digital experiences that inspire action.",
+      "startProjectButton": "Start Your Project",
+      "viewServicesButton": "View Services"
+    }
+  },
+  "wellnessEvents": {
+    "showcase": {
+      "title": "Financial Planning & Investment Strategies",
+      "subtitle": "Build financial confidence with budgeting, investing, and retirement planning workshops.",
+      "connectButton": "Join Event"
+    },
+    "whatYoullLearn": {
+      "title": "What You'll Learn",
+      "items": [
+        "Fundamentals of financial planning and goal setting",
+        "Risk assessment and portfolio diversification",
+        "Mutual funds, stocks, bonds, and real estate investment",
+        "Retirement and tax planning",
+        "Behavioral finance and investor psychology",
+        "Modern tools for tracking and managing investments"
+      ]
+    },
+    "hero": {
+      "tagline": "FINANCIAL PLANNING",
+      "title": "Master Financial Planning & Investments",
+      "description": "Build long-term wealth with a structured approach to budgeting, investing, retirement, and tax planning. Learn hands-on with modern platforms and tools to create a personalized financial roadmap and confident investment strategy."
+    },
+    "faq": {
+      "tag": "Financial Planning FAQ",
+      "title": "Financial Planning & Investment FAQ",
+      "subtitle": "",
+      "questions": [
+        {
+          "question": "Do I need prior finance or investing knowledge?",
+          "answer": "No. We start with the basics: assets, liabilities, net worth, budgeting, and simple investment concepts, then progress to portfolio management and advanced strategies."
+        },
+        {
+          "question": "What platforms and tools will we use?",
+          "answer": "We use Excel and Google Sheets for modeling, plus demo-based walk-throughs of Zerodha and Groww. For analysis, we reference Yahoo Finance, TradingView, and Moneycontrol."
+        },
+        {
+          "question": "Will I learn how to build a diversified portfolio?",
+          "answer": "Yes. We cover risk–return analysis, asset allocation, rebalancing, and diversification across equities, bonds, mutual funds, ETFs, and real estate."
+        },
+        {
+          "question": "Do you cover tax and retirement planning?",
+          "answer": "Absolutely. We discuss retirement account options, tax-efficient investing, SIPs, compounding, and long-term wealth optimization strategies."
+        },
+        {
+          "question": "Is there a hands-on project?",
+          "answer": "Yes. The capstone project guides you to create a personalized financial plan and investment portfolio that you can continue to refine after the program."
+        },
+        {
+          "question": "Who is this program ideal for?",
+          "answer": "Beginners seeking financial clarity, professionals aiming to optimize investments, and anyone who wants structured guidance to build long-term wealth."
+        }
+      ]
+    },
+    "eventTypes": {
+      "title": "Event Categories",
+      "subtitle": "Explore our diverse range of wellness events designed to support every aspect of your health journey",
+      "events": [
+        {
+          "name": "Group Fitness",
+          "description": "High-energy group workouts that build strength, endurance, and community spirit."
+        },
+        {
+          "name": "Mindfulness Workshops",
+          "description": "Guided meditation and mindfulness practices for stress reduction and mental clarity."
+        },
+        {
+          "name": "Nutrition Seminars",
+          "description": "Educational sessions on healthy eating habits and nutritional wellness."
+        },
+        {
+          "name": "Yoga Retreats",
+          "description": "Immersive yoga experiences combining physical practice with spiritual growth."
+        },
+        {
+          "name": "Wellness Challenges",
+          "description": "Community-driven challenges that motivate healthy lifestyle changes."
+        },
+        {
+          "name": "Stress Management",
+          "description": "Practical techniques and tools for managing daily stress and building resilience."
+        },
+        {
+          "name": "Health Screenings",
+          "description": "Free health assessments and wellness check-ups for community members."
+        },
+        {
+          "name": "Wellness Coaching",
+          "description": "One-on-one and group coaching sessions for personalized wellness guidance."
+        }
+      ]
+    },
+    "testimonials": {
+      "title": "Success Stories from Our Students",
+      "subtitle": "Hear from learners who transformed their financial future through our comprehensive planning and investment program",
+      "participants": {
+        "participant1": {
+          "name": "Priya Sharma",
+          "role": "Investment Program Graduate",
+          "content": "The financial planning course completely changed my approach to money management. I learned to create a solid investment portfolio and plan for retirement. My net worth has increased by 40% in just one year thanks to the strategies I learned here."
+        },
+        "participant2": {
+          "name": "Rajesh Kumar",
+          "role": "Portfolio Management Student",
+          "content": "Before this program, I was clueless about investments. The hands-on training with tools like Zerodha and Groww, along with learning about SIP and compounding, helped me build a diversified portfolio. I'm now confident about my financial future."
+        },
+        "participant3": {
+          "name": "Anita Patel",
+          "role": "Retirement Planning Graduate",
+          "content": "The retirement and tax planning modules were game-changers. I learned about tax-efficient investing and long-term wealth optimization. The capstone project helped me create a personalized financial plan that I'm now following with great results."
+        },
+        "participant4": {
+          "name": "David Williams",
+          "role": "Financial Planning Student",
+          "content": "The behavioral finance concepts opened my eyes to how emotions affect investment decisions. Combined with technical skills in Excel modeling and portfolio analysis, this program gave me the complete toolkit I needed to manage my finances professionally."
+        }
+      }
+    },
+    "cta": {
+      "title": "Start Your Financial Planning Journey",
+      "subtitle": "Transform your financial future with expert guidance, proven strategies, and hands-on investment training.",
+      "startProjectButton": "Get Started",
+      "viewServicesButton": "View All Courses"
+    }
+  },
+  "blogPost1": {
+    "hero": {
+      "category": "Wellness",
+      "readTime": "8 min read",
+      "date": "04.02.2016",
+      "title": "Take Charge of Your Life: A Complete Guide",
+      "author": "Dr. Maya Patel",
+      "authorRole": "Wellness Expert & Health Coach"
+    },
+    "content": {
+      "intro": "Taking charge of your life through health and wellness can be both empowering and transformative. With the right approach, you can build sustainable habits that lead to lasting change, improved quality of life, and personal fulfillment. This comprehensive guide will walk you through every step of your wellness journey.",
+      "section1": {
+        "title": "Understanding Your Wellness Journey",
+        "description": "Health and wellness has evolved significantly in our modern world. What once was considered just physical fitness has now become a holistic approach to living that encompasses mental, emotional, and spiritual well-being. The wellness industry continues to grow, offering opportunities for transformation across every aspect of life."
+      },
+      "section2": {
+        "title": "Key Benefits of Health and Wellness",
+        "benefits": [
+          "Improved physical health and increased energy levels",
+          "Enhanced mental clarity and emotional well-being",
+          "Better stress management and resilience",
+          "Increased self-confidence and personal growth"
+        ]
+      },
+      "section3": {
+        "title": "Step 1: Assess Your Current Wellness State",
+        "description": "Before diving into your wellness journey, it's crucial to evaluate your current health status and understand what areas need attention. This self-assessment will help you create a personalized plan and identify areas for improvement.",
+        "checklistTitle": "Wellness Assessment Checklist",
+        "checklistItems": [
+          "Physical fitness level and exercise habits",
+          "Nutrition and dietary patterns",
+          "Sleep quality and duration",
+          "Stress levels and coping mechanisms",
+          "Mental health and emotional well-being"
+        ]
+      },
+      "section4": {
+        "title": "Step 2: Choose Your Health and Wellness Platform",
+        "description": "There are numerous platforms and resources where you can find wellness support and guidance. Each has its own advantages and target audience. Research and choose the ones that best align with your health goals and lifestyle.",
+        "subtitle": "Popular Health and Wellness Platforms",
+        "platforms": [
+          {
+            "name": "MyFitnessPal",
+            "nameTranslated": "MyFitnessPal",
+            "description": "Great for nutrition tracking and calorie management"
+          },
+          {
+            "name": "Headspace",
+            "nameTranslated": "Headspace",
+            "description": "Meditation and mindfulness app for mental wellness"
+          },
+          {
+            "name": "Peloton",
+            "nameTranslated": "Peloton",
+            "description": "Comprehensive fitness platform with live classes"
+          },
+          {
+            "name": "Calm",
+            "nameTranslated": "Calm",
+            "description": "Premium platform for sleep and relaxation"
+          }
+        ]
+      },
+      "section5": {
+        "title": "Step 3: Create a Personalized Wellness Plan",
+        "description": "Your wellness plan is your roadmap to better health. It's often the foundation of your transformation journey, so make it comprehensive and realistic. A well-crafted plan can significantly increase your chances of achieving your health goals.",
+        "subtitle": "Wellness Plan Optimization Tips",
+        "tips": [
+          {
+            "title": "Set Clear Goals:",
+            "description": "Define specific, measurable, and achievable health objectives."
+          },
+          {
+            "title": "Create a Schedule:",
+            "description": "Establish consistent routines for exercise, meals, and self-care."
+          },
+          {
+            "title": "Track Your Progress:",
+            "description": "Monitor your achievements and adjust your plan as needed."
+          },
+          {
+            "title": "Build Support Systems:",
+            "description": "Connect with friends, family, or professionals who can encourage you."
+          },
+          {
+            "title": "Celebrate Milestones:",
+            "description": "Acknowledge your progress and reward yourself for achievements."
+          }
+        ]
+      },
+      "section6": {
+        "title": "Step 4: Set Realistic Wellness Goals",
+        "description": "Goal setting is one of the most important aspects of wellness. Set your goals too low, and you might not see meaningful progress. Set them too high, and you might become discouraged and give up.",
+        "subtitle": "Goal Setting Considerations",
+        "considerations": [
+          "Research evidence-based approaches for your specific health goals",
+          "Consider your current lifestyle and available time",
+          "Factor in your physical limitations and health conditions",
+          "Start with small, achievable goals and build momentum",
+          "Create different goal tiers for different aspects of wellness"
+        ]
+      },
+      "section7": {
+        "title": "Step 5: Start Your Wellness Journey",
+        "description": "Beginning your wellness journey can be the most challenging part of your transformation. However, with persistence and the right approach, you can overcome this hurdle and start building healthy habits.",
+        "subtitle": "Strategies for Starting Your Wellness Journey",
+        "strategies": [
+          {
+            "title": "Start with Small Changes:",
+            "description": "Begin with simple, manageable adjustments to your daily routine."
+          },
+          {
+            "title": "Find Accountability Partners:",
+            "description": "Connect with friends, family, or professionals who can support your journey."
+          },
+          {
+            "title": "Join Wellness Communities:",
+            "description": "Identify local groups or online communities that share your health goals."
+          },
+          {
+            "title": "Celebrate Small Wins:",
+            "description": "Acknowledge every positive step, no matter how small it may seem."
+          }
+        ]
+      },
+      "section8": {
+        "title": "Building Long-term Wellness Success",
+        "description": "Wellness is not just about achieving individual goals; it's about building a sustainable, healthy lifestyle. Focus on creating lasting habits, maintaining motivation, and continuously improving your well-being.",
+        "subtitle": "Success Principles for Wellness",
+        "principles": [
+          "Consistency is more important than perfection",
+          "Focus on progress, not perfection",
+          "Build a support system of like-minded individuals",
+          "Continuously educate yourself about health and wellness",
+          "Adapt your approach as your needs and circumstances change",
+          "Celebrate your achievements and learn from setbacks"
+        ]
+      },
+      "conclusion": {
+        "title": "Conclusion",
+        "mainText": "Starting your wellness journey requires preparation, patience, and persistence. By following these steps and maintaining a holistic approach, you can build a successful wellness lifestyle that offers the health, happiness, and fulfillment you're looking for.",
+        "finalText": "Remember, every successful wellness journey started exactly where you are now. The key is to take action, learn from your experiences, and never stop improving. Your wellness success story is waiting to be written."
+      }
+    },
+    "author": {
+      "name": "Dr. Maya Patel",
+      "role": "Wellness Expert & Health Coach",
+      "bio": "Dr. Maya Patel is a wellness expert and health coach with over 10 years of experience helping individuals transform their lives through holistic health approaches. She specializes in nutrition, fitness, mental health, and lifestyle optimization.",
+      "expertise": [
+        "Nutrition",
+        "Fitness",
+        "Mental Health",
+        "Lifestyle Coaching"
+      ]
+    },
+    "sidebar": {
+      "relatedPosts": "Related Posts",
+      "post1": {
+        "title": "Ways to Get Motivated",
+        "description": "Explore proven techniques to boost your motivation and maintain momentum in your health goals."
+      },
+      "post2": {
+        "title": "Boost Your Metabolism",
+        "description": "Unlock the secrets to naturally increasing your metabolic rate through nutrition and exercise."
+      }
+    }
+  },
+  "blogPost2": {
+    "hero": {
+      "category": "Motivation",
+      "readTime": "12 min read",
+      "date": "04.02.2016",
+      "title": "Ways to Get Motivated: A Complete Guide",
+      "author": "James Lee, CPT",
+      "authorRole": "Certified Personal Trainer & Wellness Coach"
+    },
+    "content": {
+      "intro": "Motivation is the driving force behind every successful health and wellness journey. Whether you're starting a new fitness routine, changing your eating habits, or working on mental wellness, understanding how to maintain motivation can make the difference between success and giving up. This comprehensive guide explores proven techniques to boost your motivation and maintain momentum in your health goals.",
+      "section1": {
+        "title": "Understanding Motivation in Health and Wellness",
+        "description": "Motivation in health and wellness is more than just feeling excited about your goals. It's about understanding the psychological and emotional factors that drive you to take action, maintain consistency, and overcome obstacles. True motivation comes from within and is sustained by clear purpose, achievable goals, and meaningful progress."
+      },
+      "section2": {
+        "title": "Types of Motivation That Drive Success",
+        "benefits": [
+          "Intrinsic motivation - driven by personal satisfaction and internal rewards",
+          "Extrinsic motivation - influenced by external factors like recognition or rewards",
+          "Goal-oriented motivation - focused on achieving specific health outcomes",
+          "Process-oriented motivation - finding joy in the journey itself"
+        ]
+      },
+      "section3": {
+        "title": "Strategy 1: Set Clear, Achievable Goals",
+        "description": "One of the most powerful ways to maintain motivation is to set clear, specific, and achievable goals. Vague goals like 'get healthy' are hard to measure and maintain motivation for. Instead, create SMART goals that are Specific, Measurable, Achievable, Relevant, and Time-bound.",
+        "checklistTitle": "SMART Goal Setting Checklist",
+        "checklistItems": [
+          "Specific: Define exactly what you want to achieve",
+          "Measurable: Include numbers, dates, or other quantifiable metrics",
+          "Achievable: Ensure your goals are realistic given your current situation",
+          "Relevant: Align goals with your values and long-term health vision",
+          "Time-bound: Set clear deadlines and milestones"
+        ]
+      },
+      "section4": {
+        "title": "Strategy 2: Find Your 'Why'",
+        "description": "Your 'why' is your deeper purpose for pursuing health and wellness. It's the emotional connection to your goals that keeps you going when motivation wanes. Understanding your why helps you stay committed during challenging times and makes your journey more meaningful.",
+        "subtitle": "Discovering Your Why",
+        "tips": [
+          "Reflect on what health and wellness means to you personally",
+          "Consider how achieving your goals will impact your life and relationships",
+          "Think about the legacy you want to leave for your family",
+          "Identify what you're most afraid of if you don't make changes",
+          "Connect your goals to your core values and beliefs"
+        ]
+      },
+      "section5": {
+        "title": "Strategy 3: Build a Support System",
+        "description": "No one achieves their health and wellness goals alone. A strong support system provides encouragement, accountability, and practical help when you need it most. Surround yourself with people who understand your goals and are committed to helping you succeed.",
+        "subtitle": "Creating Your Support Network",
+        "strategies": [
+          "Find an accountability partner with similar health goals",
+          "Join online communities or local groups focused on wellness",
+          "Work with certified health professionals like trainers or nutritionists",
+          "Share your goals with family and friends who can provide encouragement",
+          "Consider hiring a wellness coach for ongoing guidance and support"
+        ]
+      },
+      "section6": {
+        "title": "Strategy 4: Celebrate Small Wins",
+        "description": "Motivation thrives on progress and recognition. Celebrating small wins along your journey helps maintain momentum and reinforces positive behaviors. Every step forward, no matter how small, deserves acknowledgment and celebration.",
+        "subtitle": "Ways to Celebrate Progress",
+        "strategies": [
+          "Track your daily habits and acknowledge consistency",
+          "Take progress photos to visualize your transformation",
+          "Reward yourself with non-food treats for reaching milestones",
+          "Share your achievements with your support network",
+          "Reflect on how far you've come, not just how far you have to go"
+        ]
+      },
+      "conclusion": {
+        "title": "Conclusion",
+        "mainText": "Motivation is not a constant state but a skill that can be developed and maintained through intentional strategies. By setting clear goals, understanding your deeper why, building a strong support system, and celebrating your progress, you can maintain the motivation needed to achieve your health and wellness goals. Remember, motivation is what gets you started, but habits and systems are what keep you going."
+      }
+    },
+    "author": {
+      "name": "James Lee, CPT",
+      "role": "Certified Personal Trainer & Wellness Coach",
+      "bio": "James Lee is a certified personal trainer and wellness coach with over 8 years of experience helping individuals achieve their health and fitness goals. He specializes in motivation psychology, habit formation, and sustainable lifestyle changes.",
+      "expertise": [
+        "Personal Training",
+        "Motivation Psychology",
+        "Habit Formation",
+        "Wellness Coaching"
+      ]
+    },
+    "sidebar": {
+      "relatedPosts": "Related Posts",
+      "post1": {
+        "title": "Take Charge of Your Life",
+        "description": "Discover powerful strategies to transform your health and wellness journey."
+      },
+      "post2": {
+        "title": "Boost Your Metabolism",
+        "description": "Unlock the secrets to naturally increasing your metabolic rate."
+      }
+    }
+  },
+  "admin": {
+    "title": "Admin Dashboard",
+    "welcome": "Welcome to Admin Dashboard",
+    "overview": "System Overview",
+    "users": "All Users",
+    "userManagement": "User Management",
+    "statistics": "Statistics",
+    "recentActivity": "Recent Activity",
+    "totalUsers": "Total Users",
+    "activeUsers": "Active Users",
+    "newRegistrations": "New Registrations",
+    "userDetails": {
+      "id": "ID",
+      "name": "Name",
+      "email": "Email",
+      "loginTime": "Login Time",
+      "logoutTime": "Logout Time",
+      "status": "Status",
+      "actions": "Actions"
+    },
+    "actions": {
+      "view": "View",
+      "edit": "Edit",
+      "delete": "Delete",
+      "export": "Export Data"
+    },
+    "deleteConfirm": {
+      "title": "Delete User",
+      "message": "Are you sure you want to delete {{name}}? This action cannot be undone.",
+      "cancel": "Cancel",
+      "confirm": "Delete User"
+    },
+    "editMode": {
+      "cancel": "Cancel"
+    },
+    "filters": {
+      "all": "All Users",
+      "active": "Active",
+      "inactive": "Inactive",
+      "search": "Search users..."
+    }
+  },
+  "blogPost3": {
+    "hero": {
+      "category": "Nutrition",
+      "readTime": "10 min read",
+      "date": "04.02.2016",
+      "title": "Boost Your Metabolism",
+      "author": "Nora Alvarez, RD",
+      "authorRole": "Registered Dietitian"
+    },
+    "content": {
+      "intro": "Your metabolism is the engine that powers your body, converting food into energy and regulating countless physiological processes. While genetics play a role, there are numerous evidence-based strategies you can implement to naturally boost your metabolic rate and optimize your body's energy systems for better health and vitality.",
+      "section1": {
+        "title": "Understanding Your Metabolism",
+        "description": "Metabolism encompasses all the chemical processes that occur in your body to maintain life. Your basal metabolic rate (BMR) is the energy your body needs at rest, accounting for 60-75% of your daily calorie burn. Understanding how to optimize these processes is key to improving your overall health and energy levels.",
+        "subtitle": "Common Metabolism Myths",
+        "pitfalls": [
+          "Eating very few calories will boost metabolism",
+          "All calories are created equal for metabolism",
+          "Metabolism slows down permanently with age",
+          "Supplements alone can significantly boost metabolism"
+        ]
+      },
+      "section2": {
+        "title": "Strategy 1: Optimize Your Nutrition",
+        "description": "What you eat directly impacts your metabolic rate. Certain foods and eating patterns can increase your metabolism through the thermic effect of food (TEF) and other metabolic processes. Focus on nutrient-dense foods that support metabolic health.",
+        "matrixTitle": "Metabolism-Boosting Foods",
+        "matrixItems": [
+          {
+            "title": "Protein-Rich Foods",
+            "description": "Lean meats, fish, eggs, and legumes increase TEF by 20-30%"
+          },
+          {
+            "title": "Spicy Foods",
+            "description": "Capsaicin in peppers can temporarily boost metabolism by 8-20%"
+          },
+          {
+            "title": "Green Tea",
+            "description": "EGCG and caffeine combination supports fat oxidation"
+          },
+          {
+            "title": "Cold Water",
+            "description": "Drinking cold water can increase metabolism by 4-30% for 1-1.5 hours"
+          }
+        ],
+        "factorsTitle": "Key Nutritional Factors for Metabolism",
+        "factors": [
+          {
+            "title": "Protein Intake",
+            "description": "Aim for 0.8-1.2g per kg body weight to support muscle mass"
+          },
+          {
+            "title": "Meal Timing",
+            "description": "Regular meal patterns help maintain stable blood sugar and metabolism"
+          },
+          {
+            "title": "Hydration",
+            "description": "Even mild dehydration can slow metabolism by 2-3%"
+          },
+          {
+            "title": "Micronutrients",
+            "description": "B vitamins, iron, and magnesium are essential for metabolic processes"
+          },
+          {
+            "title": "Fiber",
+            "description": "Soluble fiber supports gut health and metabolic function"
+          }
+        ]
+      },
+      "section3": {
+        "title": "Strategy 2: Build and Maintain Muscle Mass",
+        "description": "Muscle tissue is metabolically active, burning more calories at rest than fat tissue. Building and maintaining muscle mass is one of the most effective ways to boost your metabolism long-term. Resistance training and adequate protein intake are essential components.",
+        "subtitle": "Muscle-Building Strategies",
+        "blocks": [
+          {
+            "title": "Resistance Training",
+            "description": "Aim for 2-3 strength training sessions per week targeting major muscle groups."
+          },
+          {
+            "title": "Progressive Overload",
+            "description": "Gradually increase weight, reps, or sets to continue building muscle."
+          },
+          {
+            "title": "Protein Timing",
+            "description": "Consume protein within 2 hours post-workout for optimal muscle synthesis."
+          },
+          {
+            "title": "Recovery",
+            "description": "Allow adequate rest between training sessions for muscle repair and growth."
+          }
+        ]
+      },
+      "section4": {
+        "title": "Strategy 3: Optimize Sleep and Stress Management",
+        "description": "Sleep quality and stress levels significantly impact metabolic health. Poor sleep and chronic stress can disrupt hormones that regulate metabolism, appetite, and energy expenditure. Prioritizing sleep and stress management is crucial for metabolic optimization.",
+        "subtitle": "Sleep and Stress Optimization Tools",
+        "tools": [
+          {
+            "name": "Sleep Hygiene",
+            "description": "Consistent bedtime routine and 7-9 hours of quality sleep"
+          },
+          {
+            "name": "Stress Reduction",
+            "description": "Meditation, deep breathing, and mindfulness practices"
+          },
+          {
+            "name": "Circadian Rhythm",
+            "description": "Natural light exposure and consistent meal timing"
+          },
+          {
+            "name": "Relaxation Techniques",
+            "description": "Yoga, progressive muscle relaxation, and nature exposure"
+          }
+        ]
+      },
+      "section5": {
+        "title": "Strategy 4: Incorporate High-Intensity Exercise",
+        "description": "High-intensity interval training (HIIT) and other forms of vigorous exercise can create an 'afterburn effect' where your metabolism remains elevated for hours after exercise. This excess post-exercise oxygen consumption (EPOC) can significantly boost daily calorie burn.",
+        "boundariesTitle": "HIIT Guidelines for Metabolism",
+        "boundaries": [
+          "Start with 1-2 HIIT sessions per week",
+          "Work at 80-90% of maximum heart rate during intervals",
+          "Include 1:2 or 1:3 work-to-rest ratios",
+          "Allow 48 hours between intense sessions",
+          "Combine with moderate-intensity exercise for balance"
+        ],
+        "expectationsTitle": "Exercise Expectations",
+        "expectationsDescription": "While exercise is important for metabolism, it's only one piece of the puzzle. Focus on consistency over intensity, and remember that nutrition, sleep, and stress management are equally important for metabolic health."
+      },
+      "section6": {
+        "title": "Strategy 5: Stay Consistently Active",
+        "description": "Non-exercise activity thermogenesis (NEAT) accounts for a significant portion of daily calorie burn. Simple activities like standing, walking, and fidgeting can add up to hundreds of calories burned throughout the day. Focus on increasing your daily movement.",
+        "subtitle": "NEAT Enhancement Examples",
+        "examples": [
+          {
+            "title": "Standing Desk",
+            "description": "Use a standing desk or take standing breaks every hour."
+          },
+          {
+            "title": "Walking Meetings",
+            "description": "Conduct phone calls or meetings while walking."
+          },
+          {
+            "title": "Stair Climbing",
+            "description": "Take stairs instead of elevators whenever possible."
+          },
+          {
+            "title": "Active Commuting",
+            "description": "Walk or bike to work, or park farther away from destinations."
+          }
+        ]
+      },
+      "section7": {
+        "title": "Strategy 6: Manage Your Environment",
+        "description": "Your environment significantly influences your metabolic health. Temperature, light exposure, and social factors can all impact your metabolism. Creating a metabolism-friendly environment can support your health goals.",
+        "subtitle": "Environment Optimization Factors",
+        "reasons": [
+          "Cold exposure can activate brown fat and boost metabolism",
+          "Natural light exposure supports circadian rhythm and metabolic health",
+          "Social connections and community support improve adherence to healthy habits",
+          "Reducing exposure to endocrine disruptors supports hormonal balance"
+        ]
+      },
+      "section8": {
+        "title": "Strategy 7: Track and Monitor Progress",
+        "description": "Monitoring your metabolic health helps you understand what's working and what needs adjustment. Regular tracking of key metrics can guide your approach and help you make informed decisions about your health strategies.",
+        "checklistTitle": "Metabolic Health Monitoring Checklist",
+        "checklistItems": [
+          "Track energy levels throughout the day",
+          "Monitor sleep quality and duration",
+          "Assess hunger and satiety patterns",
+          "Measure body composition changes",
+          "Evaluate exercise performance and recovery"
+        ]
+      },
+      "section9": {
+        "title": "Long-Term Metabolic Health",
+        "description": "Boosting your metabolism is a long-term commitment that requires consistency and patience. Focus on sustainable lifestyle changes rather than quick fixes. Remember that small, consistent improvements compound over time to create significant health benefits.",
+        "subtitle": "Sustainable Metabolism Strategies",
+        "strategies": [
+          {
+            "title": "Gradual Changes",
+            "description": "Implement one new habit at a time to ensure long-term success."
+          },
+          {
+            "title": "Consistency Over Perfection",
+            "description": "Focus on doing healthy behaviors most of the time, not all of the time."
+          },
+          {
+            "title": "Regular Assessment",
+            "description": "Periodically evaluate and adjust your approach based on results."
+          },
+          {
+            "title": "Professional Support",
+            "description": "Work with healthcare providers to optimize your metabolic health safely."
+          }
+        ]
+      },
+      "conclusion": {
+        "title": "Conclusion",
+        "mainText": "Boosting your metabolism is about creating a comprehensive approach to health that includes nutrition, exercise, sleep, stress management, and environmental optimization. By implementing these evidence-based strategies consistently, you can enhance your metabolic health and improve your overall well-being.",
+        "finalText": "Remember, metabolism is highly individual, and what works for one person may not work for another. Focus on finding the combination of strategies that work best for your lifestyle and health goals. With patience and consistency, you can optimize your metabolism and enjoy the benefits of improved energy, better health, and enhanced vitality."
+      }
+    },
+    "author": {
+      "name": "Nora Alvarez, RD",
+      "bio": "Nora Alvarez is a registered dietitian with over 10 years of experience in clinical nutrition and metabolic health. She specializes in helping individuals optimize their metabolism through evidence-based nutrition and lifestyle interventions.",
+      "expertise": ["Clinical Nutrition", "Metabolic Health", "Weight Management", "Sports Nutrition"]
+    },
+    "sidebar": {
+      "relatedPosts": "Related Articles",
+      "post1": {
+        "title": "Take Charge of Your Life",
+        "description": "Discover powerful strategies to transform your health and wellness journey."
+      },
+      "post2": {
+        "title": "Ways to Get Motivated",
+        "description": "Explore proven techniques to boost your motivation and maintain momentum."
+      }
+    }
+  },
+  "bmi": {
+    "title": "BMI & BMR Calculator",
+    "subtitle": "Calculate your Body Mass Index and Basal Metabolic Rate",
+    "description": "Your BMR calculator generates the number of calories your body burns per day at rest. Your BMR with activity factor is the number of calories your body burns per day based on the activity factor you selected.",
+    "form": {
+      "height": "Height / cm",
+      "weight": "Weight / kg",
+      "age": "Age",
+      "sex": "Sex",
+      "activityFactor": "Activity Factor",
+      "male": "Male",
+      "female": "Female",
+      "calculate": "Calculate BMI & BMR",
+      "reset": "Reset"
+    },
+    "activityFactors": {
+      "sedentary": "Sedentary (little or no exercise)",
+      "lightly": "Lightly active (light exercise/sports 1-3 days/week)",
+      "moderately": "Moderately active (moderate exercise/sports 3-5 days/week)",
+      "very": "Very active (hard exercise/sports 6-7 days a week)",
+      "extra": "Extra active (very hard exercise/sports & physical job)"
+    },
+    "results": {
+      "bmi": "BMI",
+      "bmr": "BMR",
+      "bmiWithActivity": "BMR with Activity Factor",
+      "status": "Status",
+      "underweight": "Underweight",
+      "healthy": "Healthy",
+      "overweight": "Overweight",
+      "obese": "Obese",
+      "caloriesPerDay": "calories per day",
+      "bmiChart": "BMI Chart",
+      "below": "Below 18.5",
+      "normal": "18.5 - 24.9",
+      "above": "25.0 - 29.9",
+      "obeseAbove": "30.0 - and Above",
+      "yourResults": "Your Results"
+    },
+    "errors": {
+      "fillAllFields": "Please fill in all fields to calculate BMI and BMR",
+      "invalidInput": "Please enter valid numbers for height, weight, and age"
+    }
+  },
+  "wellnessServices": {
+    "eyebrow": "Explore our learning programs",
+    "title": "See what our students achieve",
+    "subtitle": "Join thousands of learners achieving their goals.",
+    "viewButton": "View",
+    "sportsTraining": {
+      "title": "Computer Science",
+      "description": "Master programming, algorithms, and software development skills."
+    },
+    "spaTherapies": {
+      "title": "Business & Finance",
+      "description": "Learn business strategy, accounting, and financial management."
+    },
+    "holisticHealing": {
+      "title": "Data Science",
+      "description": "Comprehensive training in data analysis, machine learning, and AI."
+    },
+    "nutritionPlans": {
+      "title": "UI/UX Design",
+      "description": "Design intuitive interfaces and user experiences using modern tools and best practices."
+    },
+    "mindfulLiving": {
+      "title": "Digital Marketing",
+      "description": "Master SEO, social media, content marketing, and analytics."
+    },
+    "wellnessEvents": {
+      "title": "Design & Creativity",
+      "description": "Learn graphic design, UX/UI, and creative problem-solving."
+    }
+  },
+  "wellnessProgress": {
+    "title": "Track Your Learning Progress",
+    "description": "Monitor your growth and achievements with our comprehensive tracking tools.",
+    "items": {
+      "bodyBalance": "Course Completion",
+      "dailyExercise": "Daily Study Time",
+      "physicalActivity": "Practical Projects",
+      "nutritionPlan": "Skill Mastery"
+    }
+  },
+  "classesTimetable": {
+    "title": "Course Schedule",
+    "subtitle": "Plan your week with our flexible course schedule",
+    "categories": {
+      "all": "All Courses",
+      "dance": "Programming",
+      "nutrition": "Business",
+      "stretching": "Design",
+      "workout": "Data Science"
+    },
+    "days": {
+      "monday": "Monday",
+      "tuesday": "Tuesday",
+      "wednesday": "Wednesday",
+      "thursday": "Thursday",
+      "friday": "Friday",
+      "saturday": "Saturday",
+      "sunday": "Sunday"
+    },
+    "classes": {
+      "zumba": "Python Basics",
+      "powerDance": "Web Development",
+      "pilates": "UX/UI Design",
+      "yogaWorkout": "Data Analytics"
+    }
+  },
+  "pricing": {
+    "eyebrow": "PRICING",
+    "title": "Choose Your Best Plan",
+    "subtitle": "Flexible plans designed for your success.",
+    "perMonth": "per student /month",
+    "plans": [
+      {
+        "name": "Basic",
+        "price": 100,
+        "subtitle": "For Individual Learners",
+        "features": [
+          "Access to 50+ courses across all subjects",
+          "Basic learning materials and resources",
+          "Community forum support and discussions",
+          "Monthly progress reports and analytics"
+        ],
+        "cta": "Subscribe"
+      },
+      {
+        "name": "Standard",
+        "price": 200,
+        "subtitle": "Most Popular",
+        "features": [
+          "Access to all 200+ premium courses",
+          "1-on-1 mentoring sessions twice a month",
+          "Downloadable course materials and certificates",
+          "Priority email support within 24 hours"
+        ],
+        "featured": true,
+        "cta": "Subscribe"
+      },
+      {
+        "name": "Premium",
+        "price": 500,
+        "subtitle": "For Institutions",
+        "features": [
+          "Unlimited course access for all students",
+          "Dedicated account manager and support",
+          "Custom learning paths and assessments",
+          "Advanced analytics and reporting dashboard"
+        ],
+        "cta": "Subscribe"
+      }
+    ]
+  },
+  "sportsTraining": {
+    "showcase": {
+      "title": "Career Growth Through Data Science",
+      "subtitle": "Hands-on programs in ML, AI, and analytics",
+      "startButton": "Start Learning"
+    },
+    "hero": {
+      "title": "Unlock Your Athletic Potential",
+      "description": "Our sports training programs are designed as a holistic wellness service to improve your overall health, boost your fitness levels, enhance mental clarity, and help you achieve a balanced lifestyle. Experience the transformative power of structured athletic training for complete mind-body wellness.",
+      "benefits": {
+        "physicalHealth": "Improve Physical Health",
+        "mentalWellness": "Boost Mental Wellness",
+        "healthyHabits": "Build Healthy Habits",
+        "overallWellbeing": "Enhance Overall Wellbeing"
+      },
+      "getStartedButton": "Get Started",
+      "learnMoreButton": "Learn More"
+    },
+    "faq": {
+      "badge": "Health & Wellness FAQ",
+      "title": "Frequently Asked Questions",
+      "questions": [
+        {
+          "question": "What sports do you provide training for?",
+          "answer": "We provide comprehensive training for a wide range of sports including football, basketball, tennis, swimming, track and field, martial arts, and many more. Our programs are tailored to each specific sport's requirements and your individual goals."
+        },
+        {
+          "question": "Do I need to be an experienced athlete to start training?",
+          "answer": "Not at all! Our training programs are designed for athletes of all levels, from complete beginners to professional competitors. We assess your current fitness level and create a personalized program that matches your skill level and goals."
+        },
+        {
+          "question": "How often should I train to see results?",
+          "answer": "Training frequency depends on your sport, goals, and current fitness level. Generally, we recommend 3-5 sessions per week for optimal results. We'll work with you to create a sustainable training schedule that fits your lifestyle."
+        },
+        {
+          "question": "What equipment do I need for training?",
+          "answer": "Equipment requirements vary by sport and training phase. We provide most training equipment at our facility, and we'll guide you on any personal equipment you might need. We focus on using proper equipment to ensure safety and effectiveness."
+        },
+        {
+          "question": "How do you prevent training injuries?",
+          "answer": "Injury prevention is a core part of our training philosophy. We include proper warm-ups, cool-downs, technique training, and progressive overload in all programs. Our trainers are certified in injury prevention and first aid."
+        }
+      ]
+    },
+    "testimonials": {
+      "title": "Data Science Success Stories",
+      "subtitle": "Real outcomes from our ML and analytics programs",
+      "clients": {
+        "athlete1": {
+          "name": "Marcus Thompson",
+          "role": "Data Analyst",
+          "content": "Built an end-to-end sales forecasting model in Python (Pandas, scikit-learn) that reduced inventory stockouts by 18%. Earned a full-time offer within 2 months of completing the program."
+        },
+        "athlete2": {
+          "name": "Sarah Chen",
+          "role": "Machine Learning Engineer",
+          "content": "Deployed a customer churn classifier using FastAPI and TensorFlow with 91% AUC. Automated model retraining with CI/CD and monitoring, cutting churn by 12% in pilot."
+        },
+        "athlete3": {
+          "name": "David Rodriguez",
+          "role": "Business Analyst",
+          "content": "Delivered interactive Power BI dashboards for operations KPIs and anomaly detection, reducing weekly reporting time by 8 hours and improving decision speed."
+        },
+        "athlete4": {
+          "name": "Emma Wilson",
+          "role": "Data Scientist",
+          "content": "Led an NLP project for support ticket classification using spaCy and BERT embeddings, improving triage accuracy by 24% and average resolution time by 30%."
+        }
+      }
+    },
+    "programs": {
+      "title": "Our Training Programs",
+      "subtitle": "Designed for your health and wellness goals",
+      "list": [
+        { "name": "Strength Training" },
+        { "name": "Cardio Training" },
+        { "name": "Flexibility" },
+        { "name": "Sports Nutrition" },
+        { "name": "Mental Training" },
+        { "name": "Recovery" },
+        { "name": "Performance Analysis" },
+        { "name": "Team Sports" }
+      ]
+    },
+    "cta": {
+      "title": "Launch Your Data Science Career",
+      "subtitle": "Hands-on training in Machine Learning, AI, and Analytics",
+      "getStartedButton": "Start Learning",
+      "viewServicesButton": "View Data Programs"
+    }
+  }
+}
